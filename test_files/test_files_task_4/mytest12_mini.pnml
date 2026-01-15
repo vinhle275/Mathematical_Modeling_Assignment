@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<!--created Sat Nov 22 23:39:18 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-7714-BDAA6-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>test3</text>
+  </name>
+ <page id="g-7714-BDAC5-1">
+  <place id="p-7714-BDAC8-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="275" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-7714-BDAD5-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="575" y="475"/>
+   </graphics>
+  </place>
+  <place id="p-7714-BDAD7-4">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="445"/>
+   </graphics>
+  </place>
+  <transition id="t-7714-BDAD9-5">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="150" y="235"/>
+   </graphics>
+  </transition>
+  <transition id="t-7714-BDADB-6">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="305" y="460"/>
+   </graphics>
+  </transition>
+  <transition id="t-7714-BDADB-7">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="430" y="245"/>
+   </graphics>
+  </transition>
+  <arc id="e-7714-BDAE0-8" source="t-7714-BDAD9-5" target="p-7714-BDAC8-2">
+  </arc>
+  <arc id="e-7714-BDAE2-9" source="p-7714-BDAD7-4" target="t-7714-BDAD9-5">
+  </arc>
+  <arc id="e-7714-BDAE2-10" source="t-7714-BDADB-6" target="p-7714-BDAD7-4">
+  </arc>
+  <arc id="e-7714-BDAE3-11" source="p-7714-BDAD5-3" target="t-7714-BDADB-6">
+  </arc>
+  <arc id="e-7714-BDAE3-12" source="t-7714-BDADB-7" target="p-7714-BDAD5-3">
+  </arc>
+  <arc id="e-7714-BDAE3-13" source="p-7714-BDAC8-2" target="t-7714-BDADB-7">
+  </arc>
+ </page>
+ </net>
+</pnml>

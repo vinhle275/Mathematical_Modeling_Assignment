@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<!--created Fri Nov 28 10:36:42 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-2270-EC53E-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest9_mini</text>
+  </name>
+ <page id="g-2270-EC55B-1">
+  <place id="p-2270-EC55F-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="30" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-2270-EC56A-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="370" y="60"/>
+   </graphics>
+  </place>
+  <transition id="t-2270-EC56D-4">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="220" y="55"/>
+   </graphics>
+  </transition>
+  <arc id="e-2270-EC571-5" source="t-2270-EC56D-4" target="p-2270-EC56A-3">
+  </arc>
+  <arc id="e-2270-EC572-6" source="p-2270-EC55F-2" target="t-2270-EC56D-4">
+  </arc>
+ </page>
+ </net>
+</pnml>

@@ -1,0 +1,28 @@
+\section{Task 2: Explicit computation of reachable markings}
+
+Thuật toán được sử dụng là \textbf{Breadth-First Search} (BFS), giúp tìm toàn bộ reachable markings của Petri Net và xác định tập hợp tất cả các trạng thái (marking) mà hệ thống có thể đạt tới từ trạng thái ban đầu ($M_0$).
+
+
+Thuật toán bắt đầu bằng việc thiết lập các cấu trúc dữ liệu chính:
+\begin{itemize}
+    \item Marking Ban đầu ($M_0$): Là trạng thái xuất phát của Petri Net.
+    \item $Queue$:  Lưu trữ các markings đang chờ được tìm. $M_0$ được đưa vào hàng đợi ngay lúc đầu.
+    \item Tập đã duyệt ($Visited$): Lưu trữ các markings đã được tìm thấy. Điều này ngăn chặn việc lặp lại vô tận (nếu mạng có chu trình).
+    \item Tập kết quả ($RM_0$): Danh sách cuối cùng chứa tất cả các reachable markings.
+\end{itemize}
+
+
+Lặp lại quá trình đến khi $Queue$ rỗng, đảm bảo tất cả reachable markings đều đã được kiểm tra:
+
+\begin{enumerate}
+    \item Lấy Trạng thái: Lấy một marking ($m$) ra khỏi hàng đợi.
+    \item Duyệt Transitions: Thuật toán xét từng transition ($t$) có trong mạng.
+    \item Kiểm tra điều kiện Fire: Xác định xem $t$ có thể được Fire từ $m$ hay không (dựa trên số lượng token ở các Place đầu vào).
+    \item Chuyển trạng thái: Nếu $t$ có thể fire, thực hiện thao tác Fire để tính toán marking mới ($m_1$). 
+    \item Ghi nhớ và Thêm mới: Nếu $m_1$ là một marking chưa từng được duyệt ($m_1 \notin Visited$):
+        \begin{itemize}
+            \item $m_1$ được thêm vào $Queue$ để tìm các trạng thái tiếp theo từ nó.
+            \item $m_1$ được thêm vào $Visited$ và $RM_0$.
+        \end{itemize}
+\end{enumerate}
+\pagebreak

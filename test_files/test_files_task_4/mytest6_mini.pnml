@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<!--created Fri Nov 28 10:15:11 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-57B8-23629-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest6_mini</text>
+  </name>
+ <page id="g-57B8-23646-1">
+  <place id="p-57B8-23649-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="275" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-57B8-23655-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="185"/>
+   </graphics>
+  </place>
+  <place id="p-57B8-23657-4">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="490"/>
+   </graphics>
+  </place>
+  <place id="p-57B8-23659-5">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="310" y="645"/>
+   </graphics>
+  </place>
+  <place id="p-57B8-23659-6">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="580" y="470"/>
+   </graphics>
+  </place>
+  <place id="p-57B8-2365A-7">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="565" y="195"/>
+   </graphics>
+  </place>
+  <transition id="t-57B8-2365B-8">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="305" y="335"/>
+   </graphics>
+  </transition>
+  <arc id="e-57B8-23660-9" source="t-57B8-2365B-8" target="p-57B8-23655-3">
+  </arc>
+  <arc id="e-57B8-23661-10" source="t-57B8-2365B-8" target="p-57B8-23657-4">
+  </arc>
+  <arc id="e-57B8-23663-11" source="t-57B8-2365B-8" target="p-57B8-23659-5">
+  </arc>
+  <arc id="e-57B8-23663-12" source="t-57B8-2365B-8" target="p-57B8-23659-6">
+  </arc>
+  <arc id="e-57B8-23663-13" source="t-57B8-2365B-8" target="p-57B8-2365A-7">
+  </arc>
+  <arc id="e-57B8-23663-14" source="t-57B8-2365B-8" target="p-57B8-23649-2">
+  </arc>
+  <arc id="e-57B8-23664-15" source="p-57B8-23649-2" target="t-57B8-2365B-8">
+  </arc>
+ </page>
+ </net>
+</pnml>

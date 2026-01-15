@@ -1,0 +1,186 @@
+{
+    "tests": {
+        "Test 1_phi_05": {
+            "metadata": {
+                "status": "COMPLETED",
+                "accuracy_file": 1.0
+            },
+            "results": [
+                {
+                    "Test Case": 1,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.0001800060272216797,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006911754608154297,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 2,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.0002677440643310547,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006616115570068359,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 3,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00022673606872558594,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0007920265197753906,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 4,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00016260147094726562,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006451606750488281,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 5,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00021576881408691406,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006020069122314453,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 6,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00015735626220703125,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006079673767089844,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 7,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.0001678466796875,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0006318092346191406,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 8,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00022983551025390625,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0008440017700195312,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 9,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 0,
+                    "BF_Time_s": 0.00017189979553222656,
+                    "DP_Max_Val": 0.0,
+                    "DP_Time_s": 0.0007288455963134766,
+                    "Relative_Error_Percent": 0.0
+                }
+            ]
+        },
+        "Test 2_phi_20": {
+            "metadata": {
+                "status": "COMPLETED",
+                "accuracy_file": 1.0
+            },
+            "results": [
+                {
+                    "Test Case": 1,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 6507,
+                    "BF_Time_s": 0.17273688316345215,
+                    "DP_Max_Val": 6507.0,
+                    "DP_Time_s": 0.0017952919006347656,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 2,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 4294,
+                    "BF_Time_s": 0.17618703842163086,
+                    "DP_Max_Val": 4294.0,
+                    "DP_Time_s": 0.0014965534210205078,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 3,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 6013,
+                    "BF_Time_s": 0.17378902435302734,
+                    "DP_Max_Val": 6013.0,
+                    "DP_Time_s": 0.0014319419860839844,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 4,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 7079,
+                    "BF_Time_s": 0.21341705322265625,
+                    "DP_Max_Val": 7079.0,
+                    "DP_Time_s": 0.0026755332946777344,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 5,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 3539,
+                    "BF_Time_s": 0.1840970516204834,
+                    "DP_Max_Val": 3539.0,
+                    "DP_Time_s": 0.0025010108947753906,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 6,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 5270,
+                    "BF_Time_s": 0.17172026634216309,
+                    "DP_Max_Val": 5270.0,
+                    "DP_Time_s": 0.0018241405487060547,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 7,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 5712,
+                    "BF_Time_s": 0.17438578605651855,
+                    "DP_Max_Val": 5712.0,
+                    "DP_Time_s": 0.0014805793762207031,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 8,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 6219,
+                    "BF_Time_s": 0.1734147071838379,
+                    "DP_Max_Val": 6219.0,
+                    "DP_Time_s": 0.0014634132385253906,
+                    "Relative_Error_Percent": 0.0
+                },
+                {
+                    "Test Case": 9,
+                    "Is_Correct": true,
+                    "BF_Max_Val": 5641,
+                    "BF_Time_s": 0.17397785186767578,
+                    "DP_Max_Val": 5641.0,
+                    "DP_Time_s": 0.0014410018920898438,
+                    "Relative_Error_Percent": 0.0
+                }
+            ]
+        }
+    },
+    "summary": {
+        "total_files": 2,
+        "overall_accuracy_probability": 1.0
+    }
+}

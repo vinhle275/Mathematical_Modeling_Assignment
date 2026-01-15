@@ -1,0 +1,578 @@
+<?xml version="1.0"?>
+<!--created Thu Nov 27 10:09:54 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-1AE8-8C218-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest1</text>
+  </name>
+ <page id="g-1AE8-8C26E-1">
+  <place id="p-1AE8-8C278-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="280" y="210"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C293-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="580" y="205"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C298-4">
+  <name>
+   <text>p10</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="275" y="665"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C29A-5">
+  <name>
+   <text>p11</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="570" y="650"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C29C-6">
+  <name>
+   <text>p12</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="830" y="650"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C29D-7">
+  <name>
+   <text>p13</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1100" y="655"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C29E-8">
+  <name>
+   <text>p14</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1340" y="670"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C29F-9">
+  <name>
+   <text>p15</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="40" y="200"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2A0-10">
+  <name>
+   <text>p16</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="35" y="440"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2A1-11">
+  <name>
+   <text>p17</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="650"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2A2-12">
+  <name>
+   <text>p18</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2A4-13">
+  <name>
+   <text>p19</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="425" y="70"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2A5-14">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="845" y="205"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2AB-15">
+  <name>
+   <text>p20</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="690" y="100"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2AC-16">
+  <name>
+   <text>p21</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="970" y="85"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2B4-17">
+  <name>
+   <text>p22</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1245" y="70"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2B5-18">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1090" y="200"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C2B7-19">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1320" y="205"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C332-20">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1325" y="480"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C333-21">
+  <name>
+   <text>p6</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="1090" y="480"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C335-22">
+  <name>
+   <text>p7</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="830" y="475"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C337-23">
+  <name>
+   <text>p8</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="580" y="465"/>
+   </graphics>
+  </place>
+  <place id="p-1AE8-8C33D-24">
+  <name>
+   <text>p9</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="285" y="470"/>
+   </graphics>
+  </place>
+  <transition id="t-1AE8-8C33E-25">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="435" y="265"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C341-26">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="430" y="555"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C343-27">
+  <name>
+   <text>t10</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="165" y="585"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C344-28">
+  <name>
+   <text>t11</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="185" y="245"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C345-29">
+  <name>
+   <text>t12</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="295" y="100"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C346-30">
+  <name>
+   <text>t13</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="535" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C348-31">
+  <name>
+   <text>t14</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1100" y="70"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C349-32">
+  <name>
+   <text>t15</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="820" y="85"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C34A-33">
+  <name>
+   <text>t16</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="415" y="730"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C34C-34">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="695" y="275"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C34D-35">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="690" y="405"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C34E-36">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="695" y="545"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C34F-37">
+  <name>
+   <text>t5</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="980" y="305"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C350-38">
+  <name>
+   <text>t6</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="960" y="600"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C379-39">
+  <name>
+   <text>t7</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1230" y="260"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C37B-40">
+  <name>
+   <text>t8</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1220" y="390"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AE8-8C37C-41">
+  <name>
+   <text>t9</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1225" y="570"/>
+   </graphics>
+  </transition>
+  <arc id="e-1AE8-8C385-42" source="t-1AE8-8C34C-34" target="p-1AE8-8C2A5-14">
+  </arc>
+  <arc id="e-1AE8-8C38A-43" source="p-1AE8-8C335-22" target="t-1AE8-8C34F-37">
+  </arc>
+  <arc id="e-1AE8-8C38C-44" source="t-1AE8-8C34F-37" target="p-1AE8-8C2AC-16">
+  </arc>
+  <arc id="e-1AE8-8C38C-45" source="t-1AE8-8C349-32" target="p-1AE8-8C2AC-16">
+  </arc>
+  <arc id="e-1AE8-8C38D-46" source="t-1AE8-8C34F-37" target="p-1AE8-8C2B5-18">
+  </arc>
+  <arc id="e-1AE8-8C38E-47" source="p-1AE8-8C2AC-16" target="t-1AE8-8C348-31">
+  </arc>
+  <arc id="e-1AE8-8C38F-48" source="t-1AE8-8C379-39" target="p-1AE8-8C2B4-17">
+  </arc>
+  <arc id="e-1AE8-8C390-49" source="p-1AE8-8C2B5-18" target="t-1AE8-8C379-39">
+  </arc>
+  <arc id="e-1AE8-8C390-50" source="p-1AE8-8C2B5-18" target="t-1AE8-8C348-31">
+  </arc>
+  <arc id="e-1AE8-8C391-51" source="t-1AE8-8C348-31" target="p-1AE8-8C2B4-17">
+  </arc>
+  <arc id="e-1AE8-8C392-52" source="t-1AE8-8C379-39" target="p-1AE8-8C2B7-19">
+  </arc>
+  <arc id="e-1AE8-8C392-53" source="p-1AE8-8C335-22" target="t-1AE8-8C34C-34">
+  </arc>
+  <arc id="e-1AE8-8C393-54" source="t-1AE8-8C37B-40" target="p-1AE8-8C332-20">
+  </arc>
+  <arc id="e-1AE8-8C394-55" source="p-1AE8-8C333-21" target="t-1AE8-8C37B-40">
+  </arc>
+  <arc id="e-1AE8-8C394-56" source="t-1AE8-8C37C-41" target="p-1AE8-8C332-20">
+  </arc>
+  <arc id="e-1AE8-8C395-57" source="p-1AE8-8C333-21" target="t-1AE8-8C37C-41">
+  </arc>
+  <arc id="e-1AE8-8C396-58" source="t-1AE8-8C37C-41" target="p-1AE8-8C29E-8">
+  </arc>
+  <arc id="e-1AE8-8C397-59" source="p-1AE8-8C29D-7" target="t-1AE8-8C37C-41">
+  </arc>
+  <arc id="e-1AE8-8C397-60" source="t-1AE8-8C350-38" target="p-1AE8-8C29D-7">
+  </arc>
+  <arc id="e-1AE8-8C398-61" source="p-1AE8-8C29C-6" target="t-1AE8-8C350-38">
+  </arc>
+  <arc id="e-1AE8-8C399-62" source="t-1AE8-8C34E-36" target="p-1AE8-8C29C-6">
+  </arc>
+  <arc id="e-1AE8-8C399-63" source="p-1AE8-8C29A-5" target="t-1AE8-8C34E-36">
+  </arc>
+  <arc id="e-1AE8-8C39A-64" source="t-1AE8-8C34D-35" target="p-1AE8-8C335-22">
+  </arc>
+  <arc id="e-1AE8-8C39A-65" source="t-1AE8-8C33E-25" target="p-1AE8-8C337-23">
+  </arc>
+  <arc id="e-1AE8-8C39B-66" source="t-1AE8-8C33E-25" target="p-1AE8-8C293-3">
+  </arc>
+  <arc id="e-1AE8-8C39C-67" source="t-1AE8-8C341-26" target="p-1AE8-8C337-23">
+  </arc>
+  <arc id="e-1AE8-8C39D-68" source="t-1AE8-8C33E-25" target="p-1AE8-8C33D-24">
+  </arc>
+  <arc id="e-1AE8-8C39D-69" source="p-1AE8-8C33D-24" target="t-1AE8-8C341-26">
+  </arc>
+  <arc id="e-1AE8-8C39E-70" source="t-1AE8-8C341-26" target="p-1AE8-8C298-4">
+  </arc>
+  <arc id="e-1AE8-8C39F-71" source="t-1AE8-8C34A-33" target="p-1AE8-8C29A-5">
+  </arc>
+  <arc id="e-1AE8-8C39F-72" source="p-1AE8-8C298-4" target="t-1AE8-8C34A-33">
+  </arc>
+  <arc id="e-1AE8-8C3A0-73" source="t-1AE8-8C343-27" target="p-1AE8-8C33D-24">
+  </arc>
+  <arc id="e-1AE8-8C3A1-74" source="p-1AE8-8C298-4" target="t-1AE8-8C343-27">
+  </arc>
+  <arc id="e-1AE8-8C3A1-75" source="p-1AE8-8C337-23" target="t-1AE8-8C34D-35">
+  </arc>
+  <arc id="e-1AE8-8C3A2-76" source="p-1AE8-8C2A1-11" target="t-1AE8-8C344-28">
+  </arc>
+  <arc id="e-1AE8-8C3A3-77" source="t-1AE8-8C343-27" target="p-1AE8-8C2A1-11">
+  </arc>
+  <arc id="e-1AE8-8C3A4-78" source="p-1AE8-8C2A0-10" target="t-1AE8-8C343-27">
+  </arc>
+  <arc id="e-1AE8-8C3A4-79" source="t-1AE8-8C344-28" target="p-1AE8-8C278-2">
+  </arc>
+  <arc id="e-1AE8-8C3A5-80" source="p-1AE8-8C278-2" target="t-1AE8-8C33E-25">
+  </arc>
+  <arc id="e-1AE8-8C3B3-81" source="p-1AE8-8C2A4-13" target="t-1AE8-8C33E-25">
+  </arc>
+  <arc id="e-1AE8-8C3B4-82" source="t-1AE8-8C345-29" target="p-1AE8-8C2A4-13">
+  </arc>
+  <arc id="e-1AE8-8C3B4-83" source="t-1AE8-8C345-29" target="p-1AE8-8C278-2">
+  </arc>
+  <arc id="e-1AE8-8C3B5-84" source="p-1AE8-8C2A4-13" target="t-1AE8-8C346-30">
+  </arc>
+  <arc id="e-1AE8-8C3B6-85" source="t-1AE8-8C344-28" target="p-1AE8-8C2A2-12">
+  </arc>
+  <arc id="e-1AE8-8C3B7-86" source="t-1AE8-8C346-30" target="p-1AE8-8C2AB-15">
+  </arc>
+  <arc id="e-1AE8-8C3B7-87" source="t-1AE8-8C345-29" target="p-1AE8-8C29F-9">
+  </arc>
+  <arc id="e-1AE8-8C3B8-88" source="t-1AE8-8C343-27" target="p-1AE8-8C29F-9">
+  </arc>
+  <arc id="e-1AE8-8C3B8-89" source="p-1AE8-8C29F-9" target="t-1AE8-8C344-28">
+  </arc>
+  <arc id="e-1AE8-8C3B9-90" source="p-1AE8-8C2A2-12" target="t-1AE8-8C345-29">
+  </arc>
+  <arc id="e-1AE8-8C3BA-91" source="t-1AE8-8C34C-34" target="p-1AE8-8C293-3">
+  </arc>
+  <arc id="e-1AE8-8C3BB-92" source="p-1AE8-8C2AB-15" target="t-1AE8-8C349-32">
+  </arc>
+  <arc id="e-1AE8-8C3BB-93" source="p-1AE8-8C2A5-14" target="t-1AE8-8C349-32">
+  </arc>
+  <arc id="e-1AE8-8C3BC-94" source="t-1AE8-8C34E-36" target="p-1AE8-8C335-22">
+  </arc>
+ </page>
+ </net>
+</pnml>

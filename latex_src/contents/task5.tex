@@ -1,0 +1,110 @@
+\section{Task 5: Optimization over reachable markings}
+
+Giả sử ta có một Petri Net với $n$ places. Mỗi marking $m \in \{0,1\}^n$ là một trạng thái khả dĩ (thuộc tập Reachable Markings $R$). Mục tiêu là tìm Marking tối ưu $\hat{m} \in R$ sao cho hàm mục tiêu đạt giá trị lớn nhất:
+\[
+f(m) = \sum_{i=1}^n c_i m_i
+\]
+Với $c_i$ là hệ số (trọng số) cho Place $i$. \textbf{BDD} được dùng để biểu diễn tập $R$ như một hàm Bool: $R(x_1,...,x_n) = 1$ nếu và chỉ nếu marking tương ứng là khả dĩ. Hai phương pháp chính để tìm nghiệm tối ưu là \textbf{Brute-force} và \textbf{Quy hoạch động trên BDD} (BDD-DP).
+
+\subsection{Thuật Toán Quy Hoạch Động trên BDD (BDD-DP)}
+
+Phương pháp \textbf{BDD-DP} khai thác cấu trúc đồ thị chia sẻ của BDD để tối ưu hóa, tránh việc liệt kê toàn bộ nghiệm mà Brute-force yêu cầu. Thuật toán hoạt động dựa trên nguyên tắc Dynamic Programming (DP), duyệt qua toàn bộ thứ tự biến $v[1], v[2], \dots, v[n]$ (các biến Boolean đại diện cho Place) đã được cố định khi xây dựng BDD (Variable Ordering). \\
+
+Việc duyệt theo chỉ số biến $i$ là bắt buộc để đảm bảo tính đúng đắn của trọng số, ngay cả đối với các biến đã bị giản lược khỏi cấu trúc BDD.
+\\ \\
+Chúng ta định nghĩa $DP(i, \text{node})$ là giá trị tối ưu lớn nhất có thể đạt được từ trạng thái được đại diện bởi Node $\text{node}$ và bắt đầu từ biến thứ $i$ ($v[i]$).
+Tại mỗi bước, thuật toán sử dụng phép Phân tách Nhánh (tương đương với phép Cofactor) bằng cách xem xét hai trường hợp có thể của biến $v[i]$:
+\begin{itemize}
+    \item Trường hợp 0 (Low Branch): Biến $v[i]$ mang giá trị FALSE . Thao tác này dẫn đến Node con Low ($\text{node}_{\text{Low}}$).
+    \item Trường hợp 1 (High Branch): Biến $v[i]$ mang giá trị TRUE . Thao tác này dẫn đến Node con High ($\text{node}_{\text{High}}$), và cần cộng thêm trọng số $c_i$.
+\end{itemize}
+Mỗi Node trong BDD đều có tối đa hai nhánh (cạnh) đi ra, ứng với hai trường hợp giá trị Boolean này 
+
+
+ Công thức truy hồi DP được biểu diễn như sau:
+
+\[
+DP(i, \text{node}) = \max \begin{cases}
+ DP(i+1, \text{node}_{\text{Low}}) & \quad (\text{Chọn } v[i]=0) \\
+ DP(i+1, \text{node}_{\text{High}}) + c_i & \quad (\text{Chọn } v[i]=1)
+\end{cases}
+\]
+
+Trường hợp cơ sở (Base cases) bao gồm:
+\begin{itemize}
+ \item Nếu $\text{node} = \mathbf{FALSE}$ (Tập nghiệm rỗng/Không khả dĩ): $DP = -\infty$.
+ \item Nếu $\text{node} = \mathbf{TRUE}$ hoặc $i > n$ (Đã gán hết biến): $DP = 0$.
+\end{itemize}
+
+Quá trình này sử dụng kỹ thuật ghi nhớ kết quả theo khóa là cặp $(i, node)$, nhằm tránh tính toán lại các trạng thái trùng lặp.
+
+\subsection{Benchmarking}
+
+Gọi $n$ là số Places và $N_{BDD}$ là số Nodes trong BDD.
+
+
+\begin{itemize}
+\item Phương pháp Vét cạn (Brute-force):
+ \begin{itemize}
+        \item Độ phức tạp: $O(|R|)$. Trường hợp xấu nhất: $O(2^n) $.
+        \item Giải thích: Độ phức tạp bị ràng buộc bởi kích thước  của $|R|$. Phương pháp này bỏ qua lợi thế chia sẻ cấu trúc của BDD và dễ dẫn đến độ phức tạp theo cấp số mũ.
+ \end{itemize}
+
+\item Phương pháp Quy hoạch động trên BDD (BDD-DP):
+ \begin{itemize}
+        \item Độ phức tạp: $O( N_{BDD} )$.
+        \item Giải thích: Độ phức tạp được xác định bởi số lượng trạng thái DP tối đa ($ N_{BDD}$). Khi BDD nén tốt ($N_{BDD} \ll 2^n$), thuật toán cho hiệu năng vượt trội.
+\end{itemize}
+\end{itemize}
+\begin{table}[h]
+\centering
+\caption*{So sánh chi tiết giữa Brute-force và BDD-DP}
+\begin{tabular}{p{4cm} p{5cm} p{5cm}}
+	\toprule
+	\textbf{Tiêu chí} & \textbf{Brute-force} & \textbf{BDD-DP} \\
+\midrule
+Cơ chế  & Liệt kê từng nghiệm ($|R|$) & Duyệt cấu trúc đồ thị ($ N_{BDD}$) \\ 
+Độ phức tạp (Worst-case) & $O(2^n )$ & $O(N_{BDD}) $ \\ 
+Tận dụng BDD? & Không (chỉ dùng để sinh nghiệm) & Có (Tận dụng cấu trúc nén) \\ 
+Hiệu quả khi BDD nén tốt & Kém (duyệt $\approx 2^n$ nghiệm tiềm năng) & Rất cao ($N_{BDD}$ trạng thái) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=14cm,
+    height=6.5cm,
+    title={ Speedup của BDD-DP so với Brute-force},
+    xlabel={Số lượng Marking Khả dĩ $|R|$},
+    ylabel={Speed Up ($T_{bf} / T_{dp}$ )},
+    xmode=log,
+    ymode=log,
+    grid=major,
+    legend pos=north west,
+    xtick={4096,32768,260000,33000000},
+    xticklabels={4096,32768,260000,33000000},
+    legend style={at={(0.03,0.97)},anchor=north west}
+]
+\addplot[
+    color=blue,
+    mark=*,
+    thick,
+    smooth
+]
+coordinates {
+    (4096,180)
+    (32768,382.5)
+    (260000,11000)
+    (33000000,365111)
+};
+
+\addlegendentry{Speed up}
+\end{axis}
+\end{tikzpicture}
+
+\label{fig:speedup}
+\end{figure}
+Đồ thị tại cho thấy khi số lượng Marking khả dĩ ($|R|$) tăng, tỉ lệ tăng tốc ($T_{bf} / T_{dp}$) tăng theo cấp số mũ (từ $180$ lần lên hơn $365$ ngàn lần). Điều này khẳng định \textbf{BDD-DP} có khả năng tốc độ vượt trội nhờ tận dụng hiệu quả cơ chế chia sẻ cấu trúc của BDD.

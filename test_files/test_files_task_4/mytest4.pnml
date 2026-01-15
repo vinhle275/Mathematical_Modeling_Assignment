@@ -1,0 +1,684 @@
+<?xml version="1.0"?>
+<!--created Thu Nov 27 13:32:28 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-E44-1CE4B-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest4</text>
+  </name>
+ <page id="g-E44-1CE7B-1">
+  <place id="p-E44-1CE7F-2">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="200" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE8C-3">
+  <name>
+   <text>p10</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="320"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE90-4">
+  <name>
+   <text>p11</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="460"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE91-5">
+  <name>
+   <text>p12</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="600"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE91-6">
+  <name>
+   <text>p13</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1170" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE92-7">
+  <name>
+   <text>p14</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1030" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE93-8">
+  <name>
+   <text>p15</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="850" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE94-9">
+  <name>
+   <text>p16</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="690" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE95-10">
+  <name>
+   <text>p17</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="530" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE95-11">
+  <name>
+   <text>p18</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="370" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE96-12">
+  <name>
+   <text>p19</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="630"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE96-13">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="370" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE98-14">
+  <name>
+   <text>p20</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="110" y="500"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE98-15">
+  <name>
+   <text>p21</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="70" y="340"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE99-16">
+  <name>
+   <text>p22</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="180"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE9A-17">
+  <name>
+   <text>p23</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="470" y="150"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE9B-18">
+  <name>
+   <text>p24</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="625" y="160"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE9B-19">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="530" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CE9C-20">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="730" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CF17-21">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="870" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CF1A-22">
+  <name>
+   <text>p6</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1030" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CF1B-23">
+  <name>
+   <text>p7</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1180" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CF1C-24">
+  <name>
+   <text>p8</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-E44-1CF21-25">
+  <name>
+   <text>p9</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="200"/>
+   </graphics>
+  </place>
+  <transition id="t-E44-1CF23-26">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="300" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF24-27">
+  <name>
+   <text>t10</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="390"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF26-28">
+  <name>
+   <text>t11</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="520"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF26-29">
+  <name>
+   <text>t12</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1250" y="630"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF28-30">
+  <name>
+   <text>t13</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1110" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF28-31">
+  <name>
+   <text>t14</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="950" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF29-32">
+  <name>
+   <text>t15</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="760" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2A-33">
+  <name>
+   <text>t16</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="610" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2B-34">
+  <name>
+   <text>t17</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="430" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2C-35">
+  <name>
+   <text>t18</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="260" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2C-36">
+  <name>
+   <text>t19</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="150" y="570"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2D-37">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="460" y="70"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2E-38">
+  <name>
+   <text>t20</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="80" y="420"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF2F-39">
+  <name>
+   <text>t21</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="50" y="260"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF30-40">
+  <name>
+   <text>t22</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="45" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4A-41">
+  <name>
+   <text>t24</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="550" y="160"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4B-42">
+  <name>
+   <text>t26</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="620" y="360"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4C-43">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="630" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4D-44">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="810" y="70"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4D-45">
+  <name>
+   <text>t5</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="960" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4E-46">
+  <name>
+   <text>t6</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1100" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4F-47">
+  <name>
+   <text>t7</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1250" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF4F-48">
+  <name>
+   <text>t8</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="120"/>
+   </graphics>
+  </transition>
+  <transition id="t-E44-1CF50-49">
+  <name>
+   <text>t9</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="260"/>
+   </graphics>
+  </transition>
+  <arc id="e-E44-1CF55-50" source="p-E44-1CE9A-17" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF58-51" source="t-E44-1CF2D-37" target="p-E44-1CE9B-19">
+  </arc>
+  <arc id="e-E44-1CF59-52" source="t-E44-1CF4C-43" target="p-E44-1CE9C-20">
+  </arc>
+  <arc id="e-E44-1CF5A-53" source="p-E44-1CE9C-20" target="t-E44-1CF4D-44">
+  </arc>
+  <arc id="e-E44-1CF5A-54" source="t-E44-1CF4D-44" target="p-E44-1CF17-21">
+  </arc>
+  <arc id="e-E44-1CF5B-55" source="p-E44-1CF17-21" target="t-E44-1CF4D-45">
+  </arc>
+  <arc id="e-E44-1CF5B-56" source="t-E44-1CF4D-45" target="p-E44-1CF1A-22">
+  </arc>
+  <arc id="e-E44-1CF5C-57" source="p-E44-1CF1A-22" target="t-E44-1CF4E-46">
+  </arc>
+  <arc id="e-E44-1CF5D-58" source="t-E44-1CF4E-46" target="p-E44-1CF1B-23">
+  </arc>
+  <arc id="e-E44-1CF5E-59" source="p-E44-1CF1B-23" target="t-E44-1CF4F-47">
+  </arc>
+  <arc id="e-E44-1CF5F-60" source="t-E44-1CF4F-47" target="p-E44-1CF1C-24">
+  </arc>
+  <arc id="e-E44-1CF5F-61" source="p-E44-1CE9B-19" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF5F-62" source="p-E44-1CE95-10" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF60-63" source="p-E44-1CF1C-24" target="t-E44-1CF4F-48">
+  </arc>
+  <arc id="e-E44-1CF60-64" source="t-E44-1CF4F-48" target="p-E44-1CF21-25">
+  </arc>
+  <arc id="e-E44-1CF61-65" source="p-E44-1CF21-25" target="t-E44-1CF50-49">
+  </arc>
+  <arc id="e-E44-1CF61-66" source="t-E44-1CF50-49" target="p-E44-1CE8C-3">
+  </arc>
+  <arc id="e-E44-1CF62-67" source="p-E44-1CE8C-3" target="t-E44-1CF24-27">
+  </arc>
+  <arc id="e-E44-1CF63-68" source="t-E44-1CF26-28" target="p-E44-1CE91-5">
+  </arc>
+  <arc id="e-E44-1CF63-69" source="t-E44-1CF24-27" target="p-E44-1CE90-4">
+  </arc>
+  <arc id="e-E44-1CF64-70" source="p-E44-1CE90-4" target="t-E44-1CF26-28">
+  </arc>
+  <arc id="e-E44-1CF64-71" source="p-E44-1CE91-5" target="t-E44-1CF26-29">
+  </arc>
+  <arc id="e-E44-1CF65-72" source="t-E44-1CF30-40" target="p-E44-1CE7F-2">
+  </arc>
+  <arc id="e-E44-1CF65-73" source="t-E44-1CF26-29" target="p-E44-1CE91-6">
+  </arc>
+  <arc id="e-E44-1CF66-74" source="p-E44-1CE95-11" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF6F-75" source="p-E44-1CE91-6" target="t-E44-1CF28-30">
+  </arc>
+  <arc id="e-E44-1CF6F-76" source="t-E44-1CF28-30" target="p-E44-1CE92-7">
+  </arc>
+  <arc id="e-E44-1CF70-77" source="p-E44-1CE92-7" target="t-E44-1CF28-31">
+  </arc>
+  <arc id="e-E44-1CF70-78" source="t-E44-1CF28-31" target="p-E44-1CE93-8">
+  </arc>
+  <arc id="e-E44-1CF71-79" source="p-E44-1CE93-8" target="t-E44-1CF29-32">
+  </arc>
+  <arc id="e-E44-1CF71-80" source="t-E44-1CF29-32" target="p-E44-1CE94-9">
+  </arc>
+  <arc id="e-E44-1CF71-81" source="p-E44-1CE94-9" target="t-E44-1CF2A-33">
+  </arc>
+  <arc id="e-E44-1CF72-82" source="t-E44-1CF2A-33" target="p-E44-1CE95-10">
+  </arc>
+  <arc id="e-E44-1CF72-83" source="p-E44-1CE92-7" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF73-84" source="p-E44-1CE95-10" target="t-E44-1CF2B-34">
+  </arc>
+  <arc id="e-E44-1CF73-85" source="t-E44-1CF2B-34" target="p-E44-1CE95-11">
+  </arc>
+  <arc id="e-E44-1CF74-86" source="p-E44-1CE96-12" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF74-87" source="p-E44-1CE95-11" target="t-E44-1CF2C-35">
+  </arc>
+  <arc id="e-E44-1CF75-88" source="t-E44-1CF2C-35" target="p-E44-1CE96-12">
+  </arc>
+  <arc id="e-E44-1CF75-89" source="p-E44-1CE96-12" target="t-E44-1CF2C-36">
+  </arc>
+  <arc id="e-E44-1CF79-90" source="t-E44-1CF2C-36" target="p-E44-1CE98-14">
+  </arc>
+  <arc id="e-E44-1CF7A-91" source="p-E44-1CE98-14" target="t-E44-1CF2E-38">
+  </arc>
+  <arc id="e-E44-1CF7A-92" source="t-E44-1CF2E-38" target="p-E44-1CE98-15">
+  </arc>
+  <arc id="e-E44-1CF7B-93" source="p-E44-1CE98-15" target="t-E44-1CF2F-39">
+  </arc>
+  <arc id="e-E44-1CF7B-94" source="p-E44-1CE93-8" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF7C-95" source="t-E44-1CF2F-39" target="p-E44-1CE99-16">
+  </arc>
+  <arc id="e-E44-1CF7C-96" source="p-E44-1CE99-16" target="t-E44-1CF30-40">
+  </arc>
+  <arc id="e-E44-1CF7D-97" source="p-E44-1CE98-14" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF7D-98" source="p-E44-1CE9B-19" target="t-E44-1CF4C-43">
+  </arc>
+  <arc id="e-E44-1CF7E-99" source="t-E44-1CF4A-41" target="p-E44-1CE9B-19">
+  </arc>
+  <arc id="e-E44-1CF7E-100" source="t-E44-1CF2D-37" target="p-E44-1CE9A-17">
+  </arc>
+  <arc id="e-E44-1CF7F-101" source="p-E44-1CE9A-17" target="t-E44-1CF4A-41">
+  </arc>
+  <arc id="e-E44-1CF7F-102" source="t-E44-1CF4B-42" target="p-E44-1CE9B-18">
+  </arc>
+  <arc id="e-E44-1CF80-103" source="p-E44-1CE7F-2" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF80-104" source="p-E44-1CE96-13" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF81-105" source="p-E44-1CE7F-2" target="t-E44-1CF23-26">
+  </arc>
+  <arc id="e-E44-1CF81-106" source="p-E44-1CE98-15" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF81-107" source="p-E44-1CE9C-20" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF82-108" source="p-E44-1CF17-21" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF82-109" source="p-E44-1CF1A-22" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF83-110" source="p-E44-1CF1B-23" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF83-111" source="p-E44-1CF1C-24" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF84-112" source="p-E44-1CF21-25" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF84-113" source="p-E44-1CE8C-3" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF85-114" source="p-E44-1CE90-4" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF85-115" source="p-E44-1CE91-5" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF85-116" source="t-E44-1CF23-26" target="p-E44-1CE96-13">
+  </arc>
+  <arc id="e-E44-1CF86-117" source="p-E44-1CE91-6" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF86-118" source="p-E44-1CE99-16" target="t-E44-1CF4B-42">
+  </arc>
+  <arc id="e-E44-1CF87-119" source="p-E44-1CE96-13" target="t-E44-1CF2D-37">
+  </arc>
+  <arc id="e-E44-1CF87-120" source="p-E44-1CE94-9" target="t-E44-1CF4B-42">
+  </arc>
+ </page>
+ </net>
+</pnml>

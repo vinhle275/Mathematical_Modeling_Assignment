@@ -1,0 +1,86 @@
+[
+    {
+        "model": "bool_15.pnml",
+        "count": 32768,
+        "time": 14.191946268081665,
+        "memory": 51.05709743499756,
+        "status": "DONE"
+    },
+    {
+        "model": "bool_20.pnml",
+        "count": -1,
+        "time": 100,
+        "memory": 0,
+        "status": "TIMEOUT (>100s)"
+    },
+    {
+        "model": "bool_22.pnml",
+        "count": -1,
+        "time": 100,
+        "memory": 0,
+        "status": "TIMEOUT (>100s)"
+    },
+    {
+        "model": "bool_25.pnml",
+        "count": -1,
+        "time": 100,
+        "memory": 0,
+        "status": "TIMEOUT (>100s)"
+    },
+    {
+        "model": "phi_05.pnml",
+        "count": 11,
+        "time": 0.004239559173583984,
+        "memory": 0.03510570526123047,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_10.pnml",
+        "count": 123,
+        "time": 0.03253364562988281,
+        "memory": 0.22934246063232422,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_15.pnml",
+        "count": 1364,
+        "time": 0.6797614097595215,
+        "memory": 4.9717912673950195,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_20.pnml",
+        "count": 15127,
+        "time": 11.170519828796387,
+        "memory": 56.2028112411499,
+        "status": "DONE"
+    },
+    {
+        "model": "test.pnml",
+        "count": 3,
+        "time": 0.0017046928405761719,
+        "memory": 0.010827064514160156,
+        "status": "DONE"
+    },
+    {
+        "model": "test_choice.pnml",
+        "count": 3,
+        "time": 0.0015528202056884766,
+        "memory": 0.009805679321289062,
+        "status": "DONE"
+    },
+    {
+        "model": "test_cycle.pnml",
+        "count": 2,
+        "time": 0.0014030933380126953,
+        "memory": 0.009558677673339844,
+        "status": "DONE"
+    },
+    {
+        "model": "test_parallel.pnml",
+        "count": 3,
+        "time": 0.0015101432800292969,
+        "memory": 0.010323524475097656,
+        "status": "DONE"
+    }
+]

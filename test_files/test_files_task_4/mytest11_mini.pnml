@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<!--created Sat Nov 22 23:37:35 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-1FE8-13840-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>test2</text>
+  </name>
+ <page id="g-1FE8-1385E-1">
+  <place id="p-1FE8-13860-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="55" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1FE8-1386D-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="460" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1FE8-13870-4">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="480" y="485"/>
+   </graphics>
+  </place>
+  <place id="p-1FE8-13870-5">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="475"/>
+   </graphics>
+  </place>
+  <transition id="t-1FE8-13872-6">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="255" y="250"/>
+   </graphics>
+  </transition>
+  <arc id="e-1FE8-13876-7" source="p-1FE8-1386D-3" target="t-1FE8-13872-6">
+  </arc>
+  <arc id="e-1FE8-13878-8" source="t-1FE8-13872-6" target="p-1FE8-1386D-3">
+  </arc>
+  <arc id="e-1FE8-13878-9" source="p-1FE8-13870-5" target="t-1FE8-13872-6">
+  </arc>
+  <arc id="e-1FE8-13879-10" source="t-1FE8-13872-6" target="p-1FE8-13870-5">
+  </arc>
+  <arc id="e-1FE8-13879-11" source="p-1FE8-13870-4" target="t-1FE8-13872-6">
+  </arc>
+  <arc id="e-1FE8-1387A-12" source="t-1FE8-13872-6" target="p-1FE8-13870-4">
+  </arc>
+  <arc id="e-1FE8-1387B-13" source="p-1FE8-13860-2" target="t-1FE8-13872-6">
+  </arc>
+ </page>
+ </net>
+</pnml>

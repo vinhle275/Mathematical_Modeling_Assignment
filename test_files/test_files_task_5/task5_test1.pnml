@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/ptnet">
+<net id="bool_opt_25" type="http://www.pnml.org/version-2009/grammar/ptnet">
+
+<!-- Places -->
+<place id="p1"><initialMarking><text>1</text></initialMarking></place>
+<place id="p2"><initialMarking><text>0</text></initialMarking></place>
+<place id="p3"><initialMarking><text>1</text></initialMarking></place>
+<place id="p4"><initialMarking><text>0</text></initialMarking></place>
+<place id="p5"><initialMarking><text>1</text></initialMarking></place>
+<place id="p6"><initialMarking><text>0</text></initialMarking></place>
+<place id="p7"><initialMarking><text>1</text></initialMarking></place>
+<place id="p8"><initialMarking><text>0</text></initialMarking></place>
+<place id="p9"><initialMarking><text>1</text></initialMarking></place>
+<place id="p10"><initialMarking><text>0</text></initialMarking></place>
+<place id="p11"><initialMarking><text>1</text></initialMarking></place>
+<place id="p12"><initialMarking><text>0</text></initialMarking></place>
+<place id="p13"><initialMarking><text>1</text></initialMarking></place>
+<place id="p14"><initialMarking><text>0</text></initialMarking></place>
+<place id="p15"><initialMarking><text>1</text></initialMarking></place>
+<place id="p16"><initialMarking><text>0</text></initialMarking></place>
+<place id="p17"><initialMarking><text>1</text></initialMarking></place>
+<place id="p18"><initialMarking><text>0</text></initialMarking></place>
+<place id="p19"><initialMarking><text>1</text></initialMarking></place>
+<place id="p20"><initialMarking><text>0</text></initialMarking></place>
+<place id="p21"><initialMarking><text>1</text></initialMarking></place>
+<place id="p22"><initialMarking><text>0</text></initialMarking></place>
+<place id="p23"><initialMarking><text>1</text></initialMarking></place>
+<place id="p24"><initialMarking><text>0</text></initialMarking></place>
+<place id="p25"><initialMarking><text>1</text></initialMarking></place>
+<place id="p26"><initialMarking><text>0</text></initialMarking></place>
+<place id="p27"><initialMarking><text>1</text></initialMarking></place>
+<place id="p28"><initialMarking><text>0</text></initialMarking></place>
+<place id="p29"><initialMarking><text>1</text></initialMarking></place>
+<place id="p30"><initialMarking><text>0</text></initialMarking></place>
+<place id="p31"><initialMarking><text>1</text></initialMarking></place>
+<place id="p32"><initialMarking><text>0</text></initialMarking></place>
+<place id="p33"><initialMarking><text>1</text></initialMarking></place>
+<place id="p34"><initialMarking><text>0</text></initialMarking></place>
+<place id="p35"><initialMarking><text>1</text></initialMarking></place>
+<place id="p36"><initialMarking><text>0</text></initialMarking></place>
+<place id="p37"><initialMarking><text>1</text></initialMarking></place>
+<place id="p38"><initialMarking><text>0</text></initialMarking></place>
+<place id="p39"><initialMarking><text>1</text></initialMarking></place>
+<place id="p40"><initialMarking><text>0</text></initialMarking></place>
+<place id="p41"><initialMarking><text>1</text></initialMarking></place>
+<place id="p42"><initialMarking><text>0</text></initialMarking></place>
+<place id="p43"><initialMarking><text>1</text></initialMarking></place>
+<place id="p44"><initialMarking><text>0</text></initialMarking></place>
+<place id="p45"><initialMarking><text>1</text></initialMarking></place>
+<place id="p46"><initialMarking><text>0</text></initialMarking></place>
+<place id="p47"><initialMarking><text>1</text></initialMarking></place>
+<place id="p48"><initialMarking><text>0</text></initialMarking></place>
+<place id="p49"><initialMarking><text>1</text></initialMarking></place>
+<place id="p50"><initialMarking><text>0</text></initialMarking></place>
+
+<!-- Transitions -->
+<transition id="trans_00_turn_on"/><transition id="trans_00_turn_off"/>
+<transition id="trans_01_turn_on"/><transition id="trans_01_turn_off"/>
+<transition id="trans_02_turn_on"/><transition id="trans_02_turn_off"/>
+<transition id="trans_03_turn_on"/><transition id="trans_03_turn_off"/>
+<transition id="trans_04_turn_on"/><transition id="trans_04_turn_off"/>
+<transition id="trans_05_turn_on"/><transition id="trans_05_turn_off"/>
+<transition id="trans_06_turn_on"/><transition id="trans_06_turn_off"/>
+<transition id="trans_07_turn_on"/><transition id="trans_07_turn_off"/>
+<transition id="trans_08_turn_on"/><transition id="trans_08_turn_off"/>
+<transition id="trans_09_turn_on"/><transition id="trans_09_turn_off"/>
+<transition id="trans_10_turn_on"/><transition id="trans_10_turn_off"/>
+<transition id="trans_11_turn_on"/><transition id="trans_11_turn_off"/>
+<transition id="trans_12_turn_on"/><transition id="trans_12_turn_off"/>
+<transition id="trans_13_turn_on"/><transition id="trans_13_turn_off"/>
+<transition id="trans_14_turn_on"/><transition id="trans_14_turn_off"/>
+<transition id="trans_15_turn_on"/><transition id="trans_15_turn_off"/>
+<transition id="trans_16_turn_on"/><transition id="trans_16_turn_off"/>
+<transition id="trans_17_turn_on"/><transition id="trans_17_turn_off"/>
+<transition id="trans_18_turn_on"/><transition id="trans_18_turn_off"/>
+<transition id="trans_19_turn_on"/><transition id="trans_19_turn_off"/>
+<transition id="trans_20_turn_on"/><transition id="trans_20_turn_off"/>
+<transition id="trans_21_turn_on"/><transition id="trans_21_turn_off"/>
+<transition id="trans_22_turn_on"/><transition id="trans_22_turn_off"/>
+<transition id="trans_23_turn_on"/><transition id="trans_23_turn_off"/>
+<transition id="trans_24_turn_on"/><transition id="trans_24_turn_off"/>
+
+<!-- Arcs -->
+
+
+</net>
+</pnml>

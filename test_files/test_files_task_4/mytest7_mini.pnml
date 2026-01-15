@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<!--created Fri Nov 28 10:16:56 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-1AEC-56405-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest7_mini</text>
+  </name>
+ <page id="g-1AEC-56424-1">
+  <place id="p-1AEC-56427-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="280" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1AEC-56433-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="180"/>
+   </graphics>
+  </place>
+  <place id="p-1AEC-56435-4">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="490"/>
+   </graphics>
+  </place>
+  <place id="p-1AEC-56436-5">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="310" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1AEC-56438-6">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="580" y="470"/>
+   </graphics>
+  </place>
+  <place id="p-1AEC-56438-7">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="560" y="200"/>
+   </graphics>
+  </place>
+  <transition id="t-1AEC-5643E-8">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="300" y="340"/>
+   </graphics>
+  </transition>
+  <transition id="t-1AEC-56440-9">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="575" y="320"/>
+   </graphics>
+  </transition>
+  <arc id="e-1AEC-56443-10" source="p-1AEC-56427-2" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56445-11" source="t-1AEC-5643E-8" target="p-1AEC-56438-7">
+  </arc>
+  <arc id="e-1AEC-56445-12" source="t-1AEC-5643E-8" target="p-1AEC-56438-6">
+  </arc>
+  <arc id="e-1AEC-56446-13" source="t-1AEC-5643E-8" target="p-1AEC-56436-5">
+  </arc>
+  <arc id="e-1AEC-56446-14" source="t-1AEC-5643E-8" target="p-1AEC-56435-4">
+  </arc>
+  <arc id="e-1AEC-56446-15" source="t-1AEC-5643E-8" target="p-1AEC-56433-3">
+  </arc>
+  <arc id="e-1AEC-56447-16" source="t-1AEC-56440-9" target="p-1AEC-56427-2">
+  </arc>
+  <arc id="e-1AEC-56447-17" source="p-1AEC-56433-3" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56447-18" source="p-1AEC-56435-4" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56448-19" source="p-1AEC-56438-7" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56448-20" source="p-1AEC-56436-5" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56449-21" source="p-1AEC-56438-6" target="t-1AEC-56440-9">
+  </arc>
+  <arc id="e-1AEC-56449-22" source="p-1AEC-56427-2" target="t-1AEC-5643E-8">
+  </arc>
+  <arc id="e-1AEC-56449-23" source="t-1AEC-5643E-8" target="p-1AEC-56427-2">
+  </arc>
+ </page>
+ </net>
+</pnml>

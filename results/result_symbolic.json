@@ -1,0 +1,86 @@
+[
+    {
+        "model": "bool_15.pnml",
+        "count": 32768,
+        "time": 0.9321897029876709,
+        "memory": 8.157511711120605,
+        "status": "DONE"
+    },
+    {
+        "model": "bool_20.pnml",
+        "count": 1048576,
+        "time": 2.0661230087280273,
+        "memory": 18.490164756774902,
+        "status": "DONE"
+    },
+    {
+        "model": "bool_22.pnml",
+        "count": 4194304,
+        "time": 2.7726545333862305,
+        "memory": 22.50266933441162,
+        "status": "DONE"
+    },
+    {
+        "model": "bool_25.pnml",
+        "count": 33554432,
+        "time": 3.596749782562256,
+        "memory": 36.26977825164795,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_05.pnml",
+        "count": 11,
+        "time": 0.03368520736694336,
+        "memory": 0.3132658004760742,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_10.pnml",
+        "count": 123,
+        "time": 0.24423670768737793,
+        "memory": 2.5824499130249023,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_15.pnml",
+        "count": 1364,
+        "time": 2.64288067817688,
+        "memory": 10.282845497131348,
+        "status": "DONE"
+    },
+    {
+        "model": "phi_20.pnml",
+        "count": 15127,
+        "time": 2.5787229537963867,
+        "memory": 32.64735698699951,
+        "status": "DONE"
+    },
+    {
+        "model": "test.pnml",
+        "count": 3,
+        "time": 0.013560295104980469,
+        "memory": 0.04499626159667969,
+        "status": "DONE"
+    },
+    {
+        "model": "test_choice.pnml",
+        "count": 3,
+        "time": 0.017533540725708008,
+        "memory": 0.034447669982910156,
+        "status": "DONE"
+    },
+    {
+        "model": "test_cycle.pnml",
+        "count": 2,
+        "time": 0.014929533004760742,
+        "memory": 0.03045940399169922,
+        "status": "DONE"
+    },
+    {
+        "model": "test_parallel.pnml",
+        "count": 3,
+        "time": 0.016383886337280273,
+        "memory": 0.04061412811279297,
+        "status": "DONE"
+    }
+]

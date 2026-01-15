@@ -1,0 +1,180 @@
+<?xml version="1.0"?>
+<!--created Thu Nov 27 13:59:27 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-1760-ADDDF-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest4_mini</text>
+  </name>
+ <page id="g-1760-ADDFE-1">
+  <place id="p-1760-ADE01-2">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="455"/>
+   </graphics>
+  </place>
+  <place id="p-1760-ADE0D-3">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="100"/>
+   </graphics>
+  </place>
+  <place id="p-1760-ADE0F-4">
+  <name>
+   <text>p23</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="660" y="100"/>
+   </graphics>
+  </place>
+  <place id="p-1760-ADE10-5">
+  <name>
+   <text>p24</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="145" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1760-ADE11-6">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="525" y="300"/>
+   </graphics>
+  </place>
+  <place id="p-1760-ADE11-7">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="315" y="465"/>
+   </graphics>
+  </place>
+  <transition id="t-1760-ADE12-8">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="305"/>
+   </graphics>
+  </transition>
+  <transition id="t-1760-ADE14-9">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="525" y="100"/>
+   </graphics>
+  </transition>
+  <transition id="t-1760-ADE15-10">
+  <name>
+   <text>t24</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="655" y="235"/>
+   </graphics>
+  </transition>
+  <transition id="t-1760-ADE15-11">
+  <name>
+   <text>t26</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="145" y="300"/>
+   </graphics>
+  </transition>
+  <transition id="t-1760-ADE16-12">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="535" y="460"/>
+   </graphics>
+  </transition>
+  <transition id="t-1760-ADE17-13">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="140" y="460"/>
+   </graphics>
+  </transition>
+  <arc id="e-1760-ADE1A-14" source="t-1760-ADE17-13" target="p-1760-ADE01-2">
+  </arc>
+  <arc id="e-1760-ADE1C-15" source="t-1760-ADE15-10" target="p-1760-ADE11-6">
+  </arc>
+  <arc id="e-1760-ADE1C-16" source="t-1760-ADE14-9" target="p-1760-ADE0F-4">
+  </arc>
+  <arc id="e-1760-ADE1D-17" source="p-1760-ADE11-6" target="t-1760-ADE16-12">
+  </arc>
+  <arc id="e-1760-ADE1D-18" source="p-1760-ADE11-6" target="t-1760-ADE15-11">
+  </arc>
+  <arc id="e-1760-ADE1E-19" source="p-1760-ADE11-7" target="t-1760-ADE17-13">
+  </arc>
+  <arc id="e-1760-ADE1E-20" source="t-1760-ADE16-12" target="p-1760-ADE11-7">
+  </arc>
+  <arc id="e-1760-ADE1E-21" source="t-1760-ADE14-9" target="p-1760-ADE11-6">
+  </arc>
+  <arc id="e-1760-ADE1F-22" source="p-1760-ADE0F-4" target="t-1760-ADE15-11">
+  </arc>
+  <arc id="e-1760-ADE1F-23" source="p-1760-ADE0D-3" target="t-1760-ADE14-9">
+  </arc>
+  <arc id="e-1760-ADE1F-24" source="t-1760-ADE12-8" target="p-1760-ADE0D-3">
+  </arc>
+  <arc id="e-1760-ADE20-25" source="p-1760-ADE11-7" target="t-1760-ADE15-11">
+  </arc>
+  <arc id="e-1760-ADE20-26" source="p-1760-ADE01-2" target="t-1760-ADE12-8">
+  </arc>
+  <arc id="e-1760-ADE21-27" source="p-1760-ADE0D-3" target="t-1760-ADE15-11">
+  </arc>
+  <arc id="e-1760-ADE21-28" source="p-1760-ADE01-2" target="t-1760-ADE15-11">
+  </arc>
+  <arc id="e-1760-ADE60-29" source="t-1760-ADE15-11" target="p-1760-ADE10-5">
+  </arc>
+  <arc id="e-1760-ADE61-30" source="p-1760-ADE0F-4" target="t-1760-ADE15-10">
+  </arc>
+ </page>
+ </net>
+</pnml>

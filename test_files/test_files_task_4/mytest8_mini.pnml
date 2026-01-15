@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<!--created Fri Nov 28 10:18:02 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-90C-19E89-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest8_mini</text>
+  </name>
+ <page id="g-90C-19EA5-1">
+  <place id="p-90C-19EA8-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="30" y="125"/>
+   </graphics>
+  </place>
+  <transition id="t-90C-19EB4-3">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="300" y="25"/>
+   </graphics>
+  </transition>
+  <arc id="e-90C-19EBA-4" source="t-90C-19EB4-3" target="p-90C-19EA8-2">
+  </arc>
+  <arc id="e-90C-19EBB-5" source="p-90C-19EA8-2" target="t-90C-19EB4-3">
+  </arc>
+ </page>
+ </net>
+</pnml>

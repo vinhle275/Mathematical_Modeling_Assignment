@@ -1,0 +1,328 @@
+\section{Task 3: Symbolic computation of reachable markings by using BDD}
+
+Để giải quyết vấn đề bùng nổ không gian trạng thái gặp phải ở các phương pháp duyệt đồ thị truyền thống, Task 3 áp dụng phương pháp tính toán tượng trưng dựa trên Biểu đồ Quyết định Nhị phân (Binary Decision Diagrams - BDDs).
+
+\subsection{Cơ sở lý thuyết}
+\subsubsection{Lý thuyết Binary Decision Diagrams}
+Biểu đồ Quyết định Nhị phân (BDD) là một cấu trúc dữ liệu dạng đồ thị có hướng không chu trình được sử dụng để biểu diễn và thao tác các hàm Boolean:
+\[f: \{0, 1\}^n \to \{0, 1\}\]
+\textbf{Reduced Ordered BDD (ROBDD)} giúp mang lại hiệu quả tính toán và tính duy nhất về cách biểu diễn. Một BDD trở thành ROBDD khi thỏa mãn hai tính chất cốt lõi sau:
+
+\begin{enumerate}
+    \item \textbf{Ordered:} 
+    Các biến xuất hiện theo một thứ tự cố định trên mọi đường đi từ gốc đến nút lá. Điều này cho phép các thao tác logic được thực hiện hiệu quả
+
+    \item \textbf{Reduced:} 
+    Kích thước đồ thị được tối ưu bằng cách áp dụng hai quy tắc rút gọn:
+    \begin{itemize}
+        \item \textit{Redundant nodes elimination:} Nếu tại một nút $u$, nhánh con trái (Low) và nhánh con phải (High) cùng trỏ đến một nút lá giống hệt nhau. Thì nút $u$ sẽ bị xóa bỏ do nó không ảnh hưởng đến kết quả của hàm.
+        \item \textit{Isomorphic subgraphs sharing:} Nếu hai nút khác nhau $u$ và $v$ trong đồ thị đại diện cho cùng một logic (cùng nút con Low và nút con High), chúng sẽ được hợp nhất thành một nút duy nhất.
+    \end{itemize}
+\end{enumerate}
+
+ Với cấu trúc này, một đồ thị chỉ có một cách biểu diễn duy nhất, giúp cải thiện rất nhiều về hiệu suất trong việc so sánh hai đồ thị. Ngoài ra, BDD có khả năng nén cực tốt các tập hợp trạng thái lớn có tính quy luật chỉ với một công thức logic, nhờ đó biểu diễn được không gian trạng thái khổng lồ với dung lượng bộ nhớ nhỏ hơn nhiều so với phương pháp liệt kê. Hơn nữa, các phép toán logic cơ bản như \texttt{AND}, \texttt{OR}, \texttt{NOT}, và \texttt{Quantification} có thể được thực hiện trực tiếp trên cấu trúc đồ thị với độ phức tạp phụ thuộc vào kích thước của đồ thị thay vì kích thước của không gian trạng thái.
+
+\subsubsection{Biểu diễn Trạng thái mạng Petri bằng BDD}
+
+Đối với mạng Petri 1-safe, mỗi place chỉ có thể chứa tối đa 1 token, cho phép ta mô hình hóa trạng thái mạng dưới dạng nhị phân.
+
+Gọi $P = \{p_0, p_1, \dots, p_{n-1}\}$ là tập hợp gồm n places. Ta gán cho mỗi place $p_i$ một biến logic $x_i$. Một marking $M$ cụ thể trong mạng được biểu diễn bởi một vector Boolean $(x_0, \dots, x_{n-1})$ trong đó:
+\begin{itemize}
+    \item $x_i = 1$ (True): Place $p_i$ có chứa token.
+    \item $x_i = 0$ (False): Place $p_i$ rỗng.
+\end{itemize}
+
+Một tập hợp các marking $S$ được biểu diễn bởi một hàm đặc trưng $\chi_S: \{0, 1\}^n \to \{0, 1\}$. Với
+\[
+\chi_S(x_0, \dots, x_{n-1}) = 1 \iff (x_0, \dots, x_{n-1}) \in S
+\]
+
+Nghĩa là, hàm trả về giá trị 1 (True) khi và chỉ khi vector trạng thái đầu vào thuộc tập hợp $S$.
+
+\textbf{Ví dụ:} Tập hợp $S = \{(1, 0), (0, 1)\}$ (chỉ có $p_0$ hoặc chỉ có $p_1$ có token) được biểu diễn bởi công thức logic: 
+\[
+\chi_S = (x_0 \land \neg x_1) \lor (\neg x_0 \land x_1)
+\]
+
+Trong bối cảnh cần tìm tập reachable markings $S$ của mạng Petri. Hàm đặc trưng $\chi_S$ là hoàn toàn phù hợp để biểu diễn tượng trưng cho tập. Khi đó, một marking $M = (x_0, \dots, x_{n-1})$ sẽ thuộc tập reachable markings nếu $\chi_S(x_0, \dots, x_{n-1}) = 1$.
+
+BDD theo cơ sở lý thuyết trên hoàn toàn có thể biểu diễn hàm đặc trưng $\chi_S$. Dựa vào tính chất tự tối ưu kích thước, BDD vừa biểu diễn được tập reachable markings một cách nhỏ gọn chỉ trong một công thức, vừa tránh được các marking trùng lặp. Hơn thế nữa, tốc độ thao tác trên BDD vẫn được đảm bảo nhanh gọn nhờ các phép toán logic có thể được thực hiện dễ dàng trên đồ thị. 
+
+\subsection{Hiện thực thiết kế và cấu trúc dữ liệu}
+\subsubsection{Giải thuật Symbolic BFS}
+
+Thay vì duyệt từng trạng thái riêng lẻ như phương pháp truyền thống, giải thuật được cài đặt sử dụng kỹ thuật \textbf{Tính toán ảnh}. Kỹ thuật này cho phép tìm tập hợp tất cả các trạng thái kế tiếp từ tập hợp trạng thái hiện tại thông qua một bước chuyển đổi đồng thời.
+
+Quá trình này dựa trên khái niệm \textbf{Quan hệ chuyển tiếp (Transition Relation)}. Với một transition $t$, quan hệ chuyển tiếp được xây dựng từ 3 thành phần logic:
+\begin{enumerate}
+    \item \textbf{Guard ($G_t$):} Điều kiện kích hoạt chuyển tiếp. Trong mạng 1-safe, transition chỉ bắn (fire) được khi các Place đầu vào có token $(x_p)$ và các Place đầu ra (không phải là đầu vào - tránh trường hợp self-loop) rỗng $(\neg x_p)$:
+    \[ G_t = \left( \bigwedge_{p \in \bullet t} x_p \right) \land \left( \bigwedge_{p \in t^\bullet \setminus \bullet t} \neg x_p \right) \]
+    Trong đó: ${}^\bullet t$ và $t^\bullet$ lần lượt là tập các place đầu vào và ra của transition.
+    \item \textbf{Smoothing ($\exists$):} Loại bỏ giá trị cũ của các biến liên quan khỏi công thức để chuẩn bị cho việc cập nhật.
+    \item \textbf{Update ($U_t$):} Gán giá trị mới cho các biến sau khi bắn ($Input \to 0, Output \to 1$).
+\end{enumerate}
+
+Công thức biểu diễn tập hợp tất cả các trạng thái kế tiếp có thể đạt được từ tập trạng thái hiện tại $(Current)$ sau khi khai hỏa transition $t$ (ảnh của tập các trạng thái hiện tại sau khi khai hỏa) được định nghĩa như sau:
+
+    \[Image_t(Current) = (\exists V_{change} \cdot (Current \land G_t)) \land U_t\]
+    
+Trong đó, $V_{change}$ là tập hợp các biến sẽ bị thay đổi giá trị. $\exists V_{change}$ là phép \textbf{Lượng từ tồn tại}, tương ứng với thao tác \texttt{quantify} hoặc \texttt{smooth} trong thư viện BDD. Phép toán này có tác dụng "quên"  giá trị cũ của các biến thay đổi, giúp tránh mâu thuẫn logic khi hợp nhất với điều kiện cập nhật $U_t$.
+
+\textbf{Vòng lặp Điểm bất động:}
+Giải thuật thực hiện tìm kiếm theo chiều rộng bằng cách lặp lại quá trình tính ảnh và hợp (Union) các trạng thái mới vào tập đã biết ($R_k$) cho đến khi không tìm được trạng thái mới từ trạng thái hiện tại nữa:
+    \[R_{k+1} = R_k \cup \left( \bigcup_{t \in T} Image_t(R_k) \right)\]
+Thuật toán dừng lại khi $R_{k+1} = R_k$, tức là đã đạt tới \textbf{điểm bất động}, và $R_k$ chính là tập reachable markings từ trạng thái khởi đầu.
+
+\subsubsection{Cấu trúc dữ liệu}
+
+\begin{itemize}
+
+    \item \texttt{manager} là một đối tượng của lớp \texttt{dd.autoref.BDD}. Nó đóng vai trò trung tâm trong việc:
+    \begin{itemize}
+        \item Quản lý bộ nhớ cho tất cả các nút BDD trong chương trình.
+        \item Đảm bảo tính chất \textbf{Rút gọn (Reduced)} và \textbf{Có thứ tự (Ordered)} của đồ thị.
+        \item Lưu trữ bảng băm (hash table) để thực hiện quy hoạch động và chia sẻ cấu trúc con.
+        \item Quản lý danh sách biến: \texttt{bdd\_vars = ['x0', 'x1', \dots]}.
+    \end{itemize}
+
+    \item \texttt{p2bdd} (Dictionary): Ánh xạ \texttt{place\_id} $\to$ \texttt{BDD Node Object}. Dùng để xây dựng các biểu thức logic thông qua toán tử nạp chồng của Python (\texttt{\&}, \texttt{|}, \texttt{\textasciitilde}).
+
+    \item \texttt{p2varname} (Dictionary): Ánh xạ \texttt{place\_id} $\to$ \texttt{String} (tên biến, v.d. ``x0''). Cần cấu trúc này vì hàm \texttt{quantify} của thư viện \texttt{dd} yêu cầu tham số đầu vào là danh sách tên biến dưới dạng chuỗi ký tự.
+
+    \item \texttt{fires\_logic} (List): Mỗi phần tử trong danh sách tương ứng với một transition $t$ và là một tuple chứa 3 thành phần:
+    \begin{itemize}
+        \item \texttt{conditions} (BDD Node): Biểu diễn điều kiện kích hoạt (Guard).
+        \item \texttt{smooth\_vars} (Set of Strings): Tập hợp tên các biến cần làm trơn (gồm Input và Output places của $t$).
+        \item \texttt{updates} (BDD Node): Biểu diễn trạng thái các biến sau khi bắn.
+    \end{itemize}
+
+    \item \texttt{reachable\_markings}: Lưu trữ tích lũy toàn bộ các marking đã tìm thấy từ đầu đến hiện tại ($R_k$).
+
+    \item \texttt{new\_markings}: Lưu trữ các marking mới tìm thấy ở bước trước đó, dùng làm đầu vào cho bước lặp tiếp theo.
+
+\end{itemize}
+
+\subsubsection{Hiện thực chi tiết}
+
+\textbf{Thư viện BDD} được sử dụng là \texttt{dd} (phiên bản \texttt{dd.autoref}). Đây là thư viện thuần Python cung cấp giao diện lập trình trực quan để thao tác với BDD manager và các phép toán Boolean với hiệu năng cao.
+
+\textbf{Giai đoạn 1: Khởi tạo và Tiền xử lý}
+\begin{enumerate}
+    \item Khởi tạo \texttt{manager} và khai báo biến BDD theo thứ tự xuất hiện trong file.
+    \item Xây dựng BDD cho trạng thái khởi đầu $M_0$ dựa trên \texttt{initial\_marking}.
+    \item Duyệt qua danh sách Transitions để xây dựng \texttt{fires\_logic} cho từng transition.
+\end{enumerate}
+
+\textbf{Giai đoạn 2: Vòng lặp chính}:
+Vòng lặp chính thực hiện tìm kiếm điểm bất động. Tại mỗi bước lặp, thuật toán duyệt qua từng transition logic (Partitioned Approach) để tính toán trạng thái kế tiếp.
+
+\begin{enumerate}
+    \item Vòng lặp sẽ bắt đầu từ marking đầu tiên là initial marking.
+    \item Kiểm tra từng transiton xem transition nào đủ kiều kiện khai hỏa ở marking hiện tại.
+    \item Nếu có transition đủ điều kiện thì smooth các biến sẽ được cập nhật và thực hiện cập nhật biến sau khi khai hỏa.
+    \item Các marking mới tìm được sau khi khai hỏa sẽ được thêm vào \texttt{reachable\_marking} bằng phép hợp và tiếp tục vòng lăp với marking mới tìm được.
+    \item Vòng lặp sẽ dừng khi từ marking hiện tại không thu được marking mới.
+\end{enumerate}
+
+\textbf{Giai đoạn 3: Kết quả}:
+Hàm trả về đối tượng \texttt{manager}, \texttt{reachable\_markings}, \texttt{p2varname} và \texttt{p2bdd} để phục vụ cho các task sau. Tổng số lượng trạng thái đạt tới được tính bằng hàm \texttt{manager.count(reachable\_markings)}.
+
+\subsection{Benchmarking: So sánh tốc độ và bộ nhớ}
+
+\subsubsection*{3.3.1 Mô tả các file test PNML}
+
+\textbf{Dạng bool (bool\_15.pnml)}
+
+\begin{itemize}
+    \item Mô hình bật/tắt nhiều thiết bị.
+    \item Mỗi thiết bị có 2 place và 2 transition → bool\_15 có 30 place, 30 transition.
+    \item Dùng để kiểm tra mở rộng và xử lý mô hình nhị phân lớn.
+\end{itemize}
+
+\textbf{Dạng phi (phi\_05.pnml)}
+
+\begin{itemize}
+    \item Mô hình triết gia ăn tối, kiểm tra deadlock và đồng bộ.
+    \item Mỗi triết gia có think, eat và một fork chung → phi\_05 có 15 place, 10 transition.
+    \item Dùng để kiểm tra chia sẻ tài nguyên và tình huống kẹt.
+\end{itemize}
+
+\textbf{Dạng test nhỏ (test\_choice.pnml, ...)}
+
+\begin{itemize}
+    \item Các mô hình nhỏ kiểm tra cấu trúc như lựa chọn, vòng lặp, song song.
+    \item Dùng để xác minh thuật toán trên Petri Net đơn giản.
+\end{itemize}
+
+\subsubsection*{3.3.2 Kết quả Benchmarking}
+
+\begin{table}[H]
+\centering
+\small
+\caption*{So sánh chi tiết giữa phương pháp Explicit và Symbolic trên các mô hình Petri Net}
+\begin{tabular}{c|l|r|r|r|c|r|r}
+\toprule
+\textbf{STT} & \textbf{File} & \textbf{States} & \textbf{T(Exp)} & \textbf{T(Sym)} & \textbf{Speedup} & \textbf{M(Exp)} & \textbf{M(Sym)} \\
+\midrule
+1 & bool\_15 & 32768 & 14.19s & 0.93s & x15.2 & 51.06 & 8.16 \\
+2 & bool\_20 & 1048576 & ERR & 2.07s & - & --- & 18.49 \\
+3 & bool\_22 & 4194304 & ERR & 2.77s & - & --- & 22.50 \\
+4 & bool\_25 & 33554432 & ERR & 3.60s & - & --- & 36.27 \\
+5 & phi\_05 & 11 & 0.004s & 0.034s & x0.1 & 0.04 & 0.31 \\
+6 & phi\_10 & 123 & 0.033s & 0.244s & x0.1 & 0.23 & 2.58 \\
+7 & phi\_15 & 1364 & 0.68s & 2.64s & x0.3 & 4.97 & 10.28 \\
+8 & phi\_20 & 15127 & 11.17s & 2.58s & x4.3 & 56.20 & 32.65 \\
+9 & test & 3 & 0.002s & 0.014s & x0.1 & 0.01 & 0.04 \\
+10 & test\_choice & 3 & 0.002s & 0.018s & x0.1 & 0.01 & 0.03 \\
+11 & test\_cycle & 2 & 0.001s & 0.015s & x0.1 & 0.01 & 0.03 \\
+12 & test\_parallel & 3 & 0.002s & 0.016s & x0.1 & 0.01 & 0.04 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection*{3.3.3 Biểu đồ so sánh}
+"STT" trong ba biểu đồ phía dưới là số thứ tự của các file tương ứng trong bảng kết quả trên. Nhóm biểu diễn bằng số thứ tự để đảm bảo biểu đồ gọn, dễ đọc. 
+% Biểu đồ 1: Speedup
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    bar width=10pt,
+    width=12cm,
+    height=6cm,
+    ylabel={Speedup (x)},
+    xlabel={STT},
+    xtick={1,...,12},
+    xticklabel style={font=\small},
+    nodes near coords,
+    ymin=0,
+    legend style={at={(0.98,0.98)},anchor=north east}
+]
+\addplot+[fill=blue] coordinates {
+    (1,15.2)
+    (5,0.1)
+    (6,0.1)
+    (7,0.3)
+    (8,4.3)
+    (9,0.1)
+    (10,0.1)
+    (11,0.1)
+    (12,0.1)
+};
+\addlegendentry{Speedup}
+\end{axis}
+\end{tikzpicture}
+\caption{Biểu đồ speedup Symbolic so với Explicit}
+\end{figure}
+
+% Biểu đồ 2: Time (log-scale)
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=12cm,
+    height=5cm,
+    xlabel={STT},
+    ylabel={Thời gian (s, log10)},
+    xtick={1,...,12},
+    xticklabel style={font=\small},
+    ymode=log,
+    log basis y=10,
+    legend style={at={(0.98,0.98)},anchor=north east}
+]
+\addplot+[mark=*,color=red] coordinates {
+    (1,14.1919)
+    (5,0.0042)
+    (6,0.0325)
+    (7,0.6798)
+    (8,11.1705)
+    (9,0.0017)
+    (10,0.0016)
+    (11,0.0014)
+    (12,0.0015)
+};
+\addlegendentry{Time(Exp)}
+\addplot+[mark=*,color=blue] coordinates {
+    (1,0.9322)
+    (2,2.0661)
+    (3,2.7727)
+    (4,3.5967)
+    (5,0.0337)
+    (6,0.2442)
+    (7,2.6429)
+    (8,2.5787)
+    (9,0.0136)
+    (10,0.0175)
+    (11,0.0149)
+    (12,0.0164)
+};
+\addlegendentry{Time(Sym)}
+\end{axis}
+\end{tikzpicture}
+\caption{Biểu đồ thời gian thực thi (log-scale) của Explicit và Symbolic}
+\end{figure}
+
+% Biểu đồ 3: Memory (bar chart)
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    bar width=8pt,
+    width=12cm,
+    height=5cm,
+    ylabel={Memory (MB)},
+    xlabel={STT},
+    xtick={1,...,12},
+    xticklabel style={font=\small},
+    legend style={at={(0.98,0.98)},anchor=north east}
+]
+\addplot+[fill=red] coordinates {
+    (1,51.06)
+    (5,0.04)
+    (6,0.23)
+    (7,4.97)
+    (8,56.20)
+    (9,0.01)
+    (10,0.01)
+    (11,0.01)
+    (12,0.01)
+};
+\addlegendentry{Mem(Exp)}
+\addplot+[fill=blue] coordinates {
+    (1,8.16)
+    (2,18.49)
+    (3,22.50)
+    (4,36.27)
+    (5,0.31)
+    (6,2.58)
+    (7,10.28)
+    (8,32.65)
+    (9,0.04)
+    (10,0.03)
+    (11,0.03)
+    (12,0.04)
+};
+\addlegendentry{Mem(Sym)}
+\end{axis}
+\end{tikzpicture}
+\caption{Biểu đồ bộ nhớ tiêu thụ của Explicit và Symbolic}
+\end{figure}
+
+\subsubsection*{3.3.4 Nhận xét kết quả Benchmarking}
+
+\textbf{So sánh TIME, MEM và SPEEDUP:}
+\begin{itemize}
+    \item Với các mô hình nhỏ (ví dụ: phi\_05.pnml, test\_choice.pnml), phương pháp Explicit có thời gian thực thi rất nhanh và bộ nhớ tiêu thụ thấp, thậm chí nhanh hơn Symbolic. Tuy nhiên, speedup < 1 do Symbolic có overhead khởi tạo cấu trúc BDD.
+    \item Khi số lượng trạng thái tăng (ví dụ: bool\_15.pnml, phi\_20.pnml), phương pháp Symbolic (BDD) cho tốc độ vượt trội, speedup từ 4x đến hơn 15x, và bộ nhớ tiêu thụ cũng thấp hơn rõ rệt so với Explicit.
+    \item Với các mô hình cực lớn (bool\_20.pnml, bool\_22.pnml, bool\_25.pnml), phương pháp Explicit không thể hoàn thành trong thời gian cho phép (ERR/MISS), do số lượng trạng thái quá lớn dẫn đến timeout. Symbolic vẫn xử lý được trong vài giây và bộ nhớ hợp lý.
+    \item Nhìn chung, Symbolic (BDD) cho hiệu năng vượt trội ở các mô hình lớn, còn Explicit chỉ phù hợp với mô hình nhỏ.
+\end{itemize}
+
+\textbf{Giải thích về ERR/MISS:}
+\begin{itemize}
+    \item Các trường hợp ERR/MISS xuất hiện ở phương pháp Explicit là do thuật toán liệt kê trạng thái mất quá nhiều thời gian (timeout), không thể hoàn thành trong giới hạn đặt ra (ví dụ: 100s). Điều này xảy ra khi số lượng trạng thái khả dĩ tăng theo cấp số mũ.
+    \item Việc đặt timeout là cần thiết để tránh treo chương trình, đồng thời phản ánh thực tế rằng phương pháp Explicit không phù hợp cho các hệ thống lớn.
+\end{itemize}
+

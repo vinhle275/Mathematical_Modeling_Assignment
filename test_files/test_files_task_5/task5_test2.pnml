@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/ptnet">
+<net id="bool_opt_15" type="http://www.pnml.org/version-2009/grammar/ptnet">
+
+    <!-- ========== PLACES (RENAMED) ========== -->
+    <place id="p1"><initialMarking><text>0</text></initialMarking></place>
+    <place id="p2"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p3"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p4"><initialMarking><text>1</text></initialMarking></place>
+
+    <place id="p5"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p6"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p7"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p8"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p9"><initialMarking><text>0</text></initialMarking></place>
+    <place id="p10"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p11"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p12"><initialMarking><text>1</text></initialMarking></place>
+
+    <place id="p13"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p14"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p15"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p16"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p17"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p18"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p19"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p20"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p21"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p22"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p23"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p24"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p25"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p26"><initialMarking><text>1</text></initialMarking></place>
+
+    <place id="p27"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p28"><initialMarking><text>0</text></initialMarking></place>
+
+    <place id="p29"><initialMarking><text>1</text></initialMarking></place>
+    <place id="p30"><initialMarking><text>0/text></initialMarking></place>
+
+
+    <!-- ========== TRANSITIONS ========== -->
+    <transition id="trans_00_turn_on"/>
+    <transition id="trans_00_turn_off"/>
+    <transition id="trans_01_turn_on"/>
+    <transition id="trans_01_turn_off"/>
+    <transition id="trans_02_turn_on"/>
+    <transition id="trans_02_turn_off"/>
+    <transition id="trans_03_turn_on"/>
+    <transition id="trans_03_turn_off"/>
+    <transition id="trans_04_turn_on"/>
+    <transition id="trans_04_turn_off"/>
+    <transition id="trans_05_turn_on"/>
+    <transition id="trans_05_turn_off"/>
+    <transition id="trans_06_turn_on"/>
+    <transition id="trans_06_turn_off"/>
+    <transition id="trans_07_turn_on"/>
+    <transition id="trans_07_turn_off"/>
+    <transition id="trans_08_turn_on"/>
+    <transition id="trans_08_turn_off"/>
+    <transition id="trans_09_turn_on"/>
+    <transition id="trans_09_turn_off"/>
+    <transition id="trans_10_turn_on"/>
+    <transition id="trans_10_turn_off"/>
+    <transition id="trans_11_turn_on"/>
+    <transition id="trans_11_turn_off"/>
+    <transition id="trans_12_turn_on"/>
+    <transition id="trans_12_turn_off"/>
+    <transition id="trans_13_turn_on"/>
+    <transition id="trans_13_turn_off"/>
+    <transition id="trans_14_turn_on"/>
+    <transition id="trans_14_turn_off"/>
+
+
+    <!-- ========== ARCS (UPDATED) ========== -->
+
+    <arc id="a1_0"  source="p1"  target="trans_00_turn_on"/>
+    <arc id="a2_0"  source="trans_00_turn_on"  target="p2"/>
+    <arc id="a3_0"  source="p2"  target="trans_00_turn_off"/>
+    <arc id="a4_0"  source="trans_00_turn_off" target="p1"/>
+
+    <arc id="a1_1"  source="p3"  target="trans_01_turn_on"/>
+    <arc id="a2_1"  source="trans_01_turn_on"  target="p4"/>
+    <arc id="a3_1"  source="p4"  target="trans_01_turn_off"/>
+    <arc id="a4_1"  source="trans_01_turn_off" target="p3"/>
+
+    <arc id="a1_2"  source="p5"  target="trans_02_turn_on"/>
+    <arc id="a2_2"  source="trans_02_turn_on"  target="p6"/>
+    <arc id="a3_2"  source="p6"  target="trans_02_turn_off"/>
+    <arc id="a4_2"  source="trans_02_turn_off" target="p5"/>
+
+    <arc id="a1_3"  source="p7"  target="trans_03_turn_on"/>
+    <arc id="a2_3"  source="trans_03_turn_on"  target="p8"/>
+    <arc id="a3_3"  source="p8"  target="trans_03_turn_off"/>
+    <arc id="a4_3"  source="trans_03_turn_off" target="p7"/>
+
+    <arc id="a1_4"  source="p9"  target="trans_04_turn_on"/>
+    <arc id="a2_4"  source="trans_04_turn_on"  target="p10"/>
+    <arc id="a3_4"  source="p10" target="trans_04_turn_off"/>
+    <arc id="a4_4"  source="trans_04_turn_off" target="p9"/>
+
+    <arc id="a1_5"  source="p11" target="trans_05_turn_on"/>
+    <arc id="a2_5"  source="trans_05_turn_on"  target="p12"/>
+    <arc id="a3_5"  source="p12" target="trans_05_turn_off"/>
+    <arc id="a4_5"  source="trans_05_turn_off" target="p11"/>
+
+    <arc id="a1_6"  source="p13" target="trans_06_turn_on"/>
+    <arc id="a2_6"  source="trans_06_turn_on"  target="p14"/>
+    <arc id="a3_6"  source="p14" target="trans_06_turn_off"/>
+    <arc id="a4_6"  source="trans_06_turn_off" target="p13"/>
+
+    <arc id="a1_7"  source="p15" target="trans_07_turn_on"/>
+    <arc id="a2_7"  source="trans_07_turn_on"  target="p16"/>
+    <arc id="a3_7"  source="p16" target="trans_07_turn_off"/>
+    <arc id="a4_7"  source="trans_07_turn_off" target="p15"/>
+
+    <arc id="a1_8"  source="p17" target="trans_08_turn_on"/>
+    <arc id="a2_8"  source="trans_08_turn_on"  target="p18"/>
+    <arc id="a3_8"  source="p18" target="trans_08_turn_off"/>
+    <arc id="a4_8"  source="trans_08_turn_off" target="p17"/>
+
+    <arc id="a1_9"  source="p19" target="trans_09_turn_on"/>
+    <arc id="a2_9"  source="trans_09_turn_on"  target="p20"/>
+    <arc id="a3_9"  source="p20" target="trans_09_turn_off"/>
+    <arc id="a4_9"  source="trans_09_turn_off" target="p19"/>
+
+    <arc id="a1_10" source="p21" target="trans_10_turn_on"/>
+    <arc id="a2_10" source="trans_10_turn_on" target="p22"/>
+    <arc id="a3_10" source="p22" target="trans_10_turn_off"/>
+    <arc id="a4_10" source="trans_10_turn_off" target="p21"/>
+
+    <arc id="a1_11" source="p23" target="trans_11_turn_on"/>
+    <arc id="a2_11" source="trans_11_turn_on" target="p24"/>
+    <arc id="a3_11" source="p24" target="trans_11_turn_off"/>
+    <arc id="a4_11" source="trans_11_turn_off" target="p23"/>
+
+    <arc id="a1_12" source="p25" target="trans_12_turn_on"/>
+    <arc id="a2_12" source="trans_12_turn_on" target="p26"/>
+    <arc id="a3_12" source="p26" target="trans_12_turn_off"/>
+    <arc id="a4_12" source="trans_12_turn_off" target="p25"/>
+
+    <arc id="a1_13" source="p27" target="trans_13_turn_on"/>
+    <arc id="a2_13" source="trans_13_turn_on" target="p28"/>
+    <arc id="a3_13" source="p28" target="trans_13_turn_off"/>
+    <arc id="a4_13" source="trans_13_turn_off" target="p27"/>
+
+    <arc id="a1_14" source="p29" target="trans_14_turn_on"/>
+    <arc id="a2_14" source="trans_14_turn_on" target="p30"/>
+    <arc id="a3_14" source="p30" target="trans_14_turn_off"/>
+    <arc id="a4_14" source="trans_14_turn_off" target="p29"/>
+
+</net>
+</pnml>

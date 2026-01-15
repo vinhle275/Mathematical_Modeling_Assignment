@@ -1,0 +1,30 @@
+\babel@toc {vietnamese}{}\relax 
+\contentsline {section}{\numberline {1}Task 1: Đọc và xây dựng mô hình Petri Net từ file PNML}{3}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Mục tiêu}{3}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Phương pháp hiện thực}{3}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.2.1}Xử lý namespace trong PNML}{4}{subsubsection.1.2.1}%
+\contentsline {subsubsection}{\numberline {1.2.2}Trích xuất các thành phần của Petri Net}{4}{subsubsection.1.2.2}%
+\contentsline {subsubsection}{\numberline {1.2.3}Kiểm tra tính hợp lệ và ràng buộc 1-safe}{4}{subsubsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.3}Minh hoạ kết quả}{5}{subsection.1.3}%
+\contentsline {section}{\numberline {2}Task 2: Explicit computation of reachable markings}{6}{section.2}%
+\contentsline {section}{\numberline {3}Task 3: Symbolic computation of reachable markings by using BDD}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Cơ sở lý thuyết}{7}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Lý thuyết Binary Decision Diagrams}{7}{subsubsection.3.1.1}%
+\contentsline {subsubsection}{\numberline {3.1.2}Biểu diễn Trạng thái mạng Petri bằng BDD}{8}{subsubsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.2}Hiện thực thiết kế và cấu trúc dữ liệu}{8}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Giải thuật Symbolic BFS}{8}{subsubsection.3.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2}Cấu trúc dữ liệu}{9}{subsubsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.3}Hiện thực chi tiết}{10}{subsubsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.3}Benchmarking: So sánh tốc độ và bộ nhớ}{11}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Task 4: ILP + BDD deadlock detection}{14}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Ý tưởng hiện thực}{14}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Hiện thực cụ thể}{14}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Bước 1: Khởi tạo ILP và Biến}{14}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Bước 2: Cắt tỉa không gian}{15}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.3}Bước 3: Ràng buộc phương trình trạng thái (State Equation)}{15}{subsubsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {4.2.4}Bước 4: Ràng buộc Deadlock}{15}{subsubsection.4.2.4}%
+\contentsline {subsubsection}{\numberline {4.2.5}Bước 5: Giải và Kiểm tra}{16}{subsubsection.4.2.5}%
+\contentsline {subsection}{\numberline {4.3}Kết quả thực nghiệm}{17}{subsection.4.3}%
+\contentsline {section}{\numberline {5}Task 5: Optimization over reachable markings}{17}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Thuật Toán Quy Hoạch Động trên BDD (BDD-DP)}{18}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Benchmarking}{18}{subsection.5.2}%

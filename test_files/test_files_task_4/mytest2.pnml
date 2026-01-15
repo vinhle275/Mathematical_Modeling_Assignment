@@ -1,0 +1,614 @@
+<?xml version="1.0"?>
+<!--created Thu Nov 27 13:27:09 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-1324-B06C6-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest2</text>
+  </name>
+ <page id="g-1324-B06E6-1">
+  <place id="p-1324-B06E9-2">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="200" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06F5-3">
+  <name>
+   <text>p10</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="320"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06F8-4">
+  <name>
+   <text>p11</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="460"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06F9-5">
+  <name>
+   <text>p12</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="600"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FA-6">
+  <name>
+   <text>p13</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1170" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FB-7">
+  <name>
+   <text>p14</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1030" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FC-8">
+  <name>
+   <text>p15</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="850" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FC-9">
+  <name>
+   <text>p16</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="690" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FD-10">
+  <name>
+   <text>p17</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="530" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FE-11">
+  <name>
+   <text>p18</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="370" y="640"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FE-12">
+  <name>
+   <text>p19</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="630"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B06FF-13">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="370" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0700-14">
+  <name>
+   <text>p20</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="110" y="500"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0701-15">
+  <name>
+   <text>p21</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="70" y="340"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0701-16">
+  <name>
+   <text>p22</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="180"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0705-17">
+  <name>
+   <text>p23</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="470" y="150"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0706-18">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="530" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0707-19">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="730" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B0707-20">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="870" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B074B-21">
+  <name>
+   <text>p6</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1030" y="60"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B074C-22">
+  <name>
+   <text>p7</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1180" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B074D-23">
+  <name>
+   <text>p8</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-1324-B074E-24">
+  <name>
+   <text>p9</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="200"/>
+   </graphics>
+  </place>
+  <transition id="t-1324-B074E-25">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="300" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0750-26">
+  <name>
+   <text>t10</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="390"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0752-27">
+  <name>
+   <text>t11</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="520"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0752-28">
+  <name>
+   <text>t12</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1250" y="630"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0753-29">
+  <name>
+   <text>t13</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1110" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0754-30">
+  <name>
+   <text>t14</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="950" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0755-31">
+  <name>
+   <text>t15</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="760" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0755-32">
+  <name>
+   <text>t16</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="610" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0756-33">
+  <name>
+   <text>t17</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="430" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0757-34">
+  <name>
+   <text>t18</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="260" y="640"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0758-35">
+  <name>
+   <text>t19</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="150" y="570"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0759-36">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="460" y="70"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0759-37">
+  <name>
+   <text>t20</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="80" y="420"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B075A-38">
+  <name>
+   <text>t21</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="50" y="260"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B075B-39">
+  <name>
+   <text>t22</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="50" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B075C-40">
+  <name>
+   <text>t24</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="550" y="160"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0776-41">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="630" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0776-42">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="810" y="70"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0777-43">
+  <name>
+   <text>t5</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="960" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0778-44">
+  <name>
+   <text>t6</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1100" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0779-45">
+  <name>
+   <text>t7</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1250" y="60"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B0779-46">
+  <name>
+   <text>t8</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="120"/>
+   </graphics>
+  </transition>
+  <transition id="t-1324-B077A-47">
+  <name>
+   <text>t9</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="1350" y="260"/>
+   </graphics>
+  </transition>
+  <arc id="e-1324-B077E-48" source="t-1324-B075B-39" target="p-1324-B06E9-2">
+  </arc>
+  <arc id="e-1324-B0780-49" source="t-1324-B0776-41" target="p-1324-B0707-19">
+  </arc>
+  <arc id="e-1324-B0781-50" source="p-1324-B0707-19" target="t-1324-B0776-42">
+  </arc>
+  <arc id="e-1324-B0781-51" source="t-1324-B0776-42" target="p-1324-B0707-20">
+  </arc>
+  <arc id="e-1324-B0782-52" source="p-1324-B0707-20" target="t-1324-B0777-43">
+  </arc>
+  <arc id="e-1324-B0783-53" source="p-1324-B0706-18" target="t-1324-B0776-41">
+  </arc>
+  <arc id="e-1324-B0783-54" source="t-1324-B0777-43" target="p-1324-B074B-21">
+  </arc>
+  <arc id="e-1324-B0783-55" source="p-1324-B074B-21" target="t-1324-B0778-44">
+  </arc>
+  <arc id="e-1324-B0784-56" source="t-1324-B0778-44" target="p-1324-B074C-22">
+  </arc>
+  <arc id="e-1324-B0784-57" source="p-1324-B074C-22" target="t-1324-B0779-45">
+  </arc>
+  <arc id="e-1324-B0784-58" source="t-1324-B0779-45" target="p-1324-B074D-23">
+  </arc>
+  <arc id="e-1324-B0785-59" source="t-1324-B0759-37" target="p-1324-B0701-15">
+  </arc>
+  <arc id="e-1324-B0785-60" source="p-1324-B074D-23" target="t-1324-B0779-46">
+  </arc>
+  <arc id="e-1324-B0786-61" source="t-1324-B0779-46" target="p-1324-B074E-24">
+  </arc>
+  <arc id="e-1324-B0786-62" source="p-1324-B074E-24" target="t-1324-B077A-47">
+  </arc>
+  <arc id="e-1324-B0786-63" source="t-1324-B077A-47" target="p-1324-B06F5-3">
+  </arc>
+  <arc id="e-1324-B0787-64" source="p-1324-B06F5-3" target="t-1324-B0750-26">
+  </arc>
+  <arc id="e-1324-B0787-65" source="t-1324-B075C-40" target="p-1324-B0706-18">
+  </arc>
+  <arc id="e-1324-B0788-66" source="t-1324-B0750-26" target="p-1324-B06F8-4">
+  </arc>
+  <arc id="e-1324-B0788-67" source="p-1324-B06F8-4" target="t-1324-B0752-27">
+  </arc>
+  <arc id="e-1324-B078C-68" source="t-1324-B0752-27" target="p-1324-B06F9-5">
+  </arc>
+  <arc id="e-1324-B078C-69" source="p-1324-B06F9-5" target="t-1324-B0752-28">
+  </arc>
+  <arc id="e-1324-B078D-70" source="p-1324-B0701-15" target="t-1324-B075A-38">
+  </arc>
+  <arc id="e-1324-B078D-71" source="t-1324-B0752-28" target="p-1324-B06FA-6">
+  </arc>
+  <arc id="e-1324-B078E-72" source="p-1324-B06FA-6" target="t-1324-B0753-29">
+  </arc>
+  <arc id="e-1324-B078E-73" source="t-1324-B0753-29" target="p-1324-B06FB-7">
+  </arc>
+  <arc id="e-1324-B078E-74" source="p-1324-B06FB-7" target="t-1324-B0754-30">
+  </arc>
+  <arc id="e-1324-B078F-75" source="t-1324-B0754-30" target="p-1324-B06FC-8">
+  </arc>
+  <arc id="e-1324-B0798-76" source="p-1324-B06FC-8" target="t-1324-B0755-31">
+  </arc>
+  <arc id="e-1324-B0799-77" source="t-1324-B0759-36" target="p-1324-B0705-17">
+  </arc>
+  <arc id="e-1324-B0799-78" source="t-1324-B0755-31" target="p-1324-B06FC-9">
+  </arc>
+  <arc id="e-1324-B079A-79" source="p-1324-B06FC-9" target="t-1324-B0755-32">
+  </arc>
+  <arc id="e-1324-B079A-80" source="t-1324-B0755-32" target="p-1324-B06FD-10">
+  </arc>
+  <arc id="e-1324-B079A-81" source="t-1324-B075A-38" target="p-1324-B0701-16">
+  </arc>
+  <arc id="e-1324-B079B-82" source="p-1324-B06FD-10" target="t-1324-B0756-33">
+  </arc>
+  <arc id="e-1324-B079B-83" source="t-1324-B0756-33" target="p-1324-B06FE-11">
+  </arc>
+  <arc id="e-1324-B079C-84" source="p-1324-B06FE-11" target="t-1324-B0757-34">
+  </arc>
+  <arc id="e-1324-B079C-85" source="t-1324-B0757-34" target="p-1324-B06FE-12">
+  </arc>
+  <arc id="e-1324-B079C-86" source="p-1324-B06FE-12" target="t-1324-B0758-35">
+  </arc>
+  <arc id="e-1324-B079D-87" source="t-1324-B0758-35" target="p-1324-B0700-14">
+  </arc>
+  <arc id="e-1324-B079D-88" source="p-1324-B0700-14" target="t-1324-B0759-37">
+  </arc>
+  <arc id="e-1324-B079E-89" source="p-1324-B0705-17" target="t-1324-B075C-40">
+  </arc>
+  <arc id="e-1324-B079E-90" source="p-1324-B0701-16" target="t-1324-B075B-39">
+  </arc>
+  <arc id="e-1324-B079E-91" source="p-1324-B06E9-2" target="t-1324-B074E-25">
+  </arc>
+  <arc id="e-1324-B079F-92" source="t-1324-B074E-25" target="p-1324-B06FF-13">
+  </arc>
+  <arc id="e-1324-B079F-93" source="p-1324-B06FF-13" target="t-1324-B0759-36">
+  </arc>
+  <arc id="e-1324-B07A0-94" source="t-1324-B0759-36" target="p-1324-B0706-18">
+  </arc>
+ </page>
+ </net>
+</pnml>

@@ -1,0 +1,109 @@
+\section{Task 4: ILP + BDD deadlock detection}
+\subsection{Ý tưởng hiện thực}
+
+\textbf{Deadlock} được định nghĩa la trong mạng Petri 1-safe là một marking mà tại đó hệ thống dừng hoạt động hoàn toàn do không có transition nào đủ điều kiện khai hỏa.
+Để tìm kiếm deadlock, nhóm kết hợp hai công cụ chính:
+\begin{itemize}
+    \item \textbf{Lập trình Tuyến tính Số nguyên (ILP)} - Thư viện \texttt{pulp}: Dùng để mô hình hóa cấu trúc mạng thành các phương trình. Mục tiêu là nhanh chóng tìm kiếm các ứng viên deadlock tiềm năng thỏa mãn phương trình trạng thái và điều kiện bất hoạt.
+    \item \textbf{Sơ đồ Quyết định Nhị phân (BDD)} - Thư viện \texttt{dd}: Dùng để quản lý không gian trạng thái. BDD thực hiện cắt tỉa các vị trí non-reachable và kiểm tra reachability của nghiệm ILP.
+\end{itemize}
+
+\subsection{Hiện thực cụ thể}
+
+\subsubsection{Bước 1: Khởi tạo ILP và Biến}
+
+Khởi tạo bài toán tối ưu hóa với \texttt{pulp.LpMinimize}. Các biến quyết định được định nghĩa như sau:
+\begin{itemize}
+    \item $x_p \in \{0, 1\}$: Biến nhị phân đại diện cho trạng thái của place $p$.
+    \item $\sigma_t \in \mathbb{Z}_{\ge 0}$: Biến nguyên không âm đại diện cho tổng số lần transition $t$ đã bắn để đạt đến trạng thái hiện tại từ trạng thái đầu.
+\end{itemize}
+
+\subsubsection{Bước 2: Cắt tỉa không gian}
+
+Trước khi thiết lập các ràng buộc phức tạp, nhóm thực hiện cắt tỉa các place không bao giờ chứa token để giảm không gian tìm kiếm. Dựa trên tập reachable markings ($R$) đã được tính toán bằng BDD.\\
+
+Với mỗi place $p$, nếu:
+
+$$\{ M \in R \mid M(p) > 0 \} = \emptyset$$
+
+ta thêm ràng buộc cứng:
+$$x_p = 0$$
+
+\subsubsection{Bước 3: Ràng buộc phương trình trạng thái (State Equation)}
+
+Để đảm bảo nghiệm tìm được tuân thủ quy tắc bắn của mạng Petri, marking $M$ (đại diện bởi các biến $x_p$) phải thỏa mãn phương trình trạng thái so với marking khởi tạo $M_0$:
+
+
+
+$$x_p = M_0(p) + \sum_{t \in ^\bullet p} \sigma_t - \sum_{t \in p^\bullet} \sigma_t, \quad \forall p \in P$$
+
+Trong đó:
+\begin{itemize}
+
+    \item $\mathbf{M_0(p)}$: Marking Khởi tạo (số token ban đầu) tại Place $p$. $M_0(p) \in \{0, 1\}$.
+    \item $\mathbf{\sigma_t}$: Biến đếm bắn (firing count). Là số lần Transition $t$ đã bắn để đạt từ $M_0$ đến $x_p$. $\sigma_t \in \mathbb{Z}_{\ge 0}$.
+    \item $\mathbf{P}$: Tập hợp tất cả các places trong mạng Petri.
+    \item $\mathbf{^\bullet p}$: Tập hợp các transitions đầu vào của Place $p$ (có cung đi vào $p$).
+    \item $\mathbf{p^\bullet}$: Tập hợp các transitions đầu ra của Place $p$ (có cung đi ra khỏi $p$).
+\end{itemize}
+
+\textbf{Ý nghĩa:} Phương trình Trạng thái này đảm bảo marking cuối cùng ($x_p$) là một trạng thái \textbf{Reachable} từ marking ban đầu ($M_0$) thông qua một chuỗi bắn $\sigma$.
+
+
+\subsubsection{Bước 4: Ràng buộc Deadlock}
+
+Một marking là deadlock nếu không có transition nào kích hoạt được. Với mỗi transition $t$, điều kiện "không bắn được" xảy ra trong mạng Petri 1-safe khi: thiếu token ở Input Place hoặc bị chặn bởi token ở Output Place. Ràng buộc này được mô hình hóa như sau:
+
+$$\sum_{p \in ^\bullet t} (1 - x_p) + \sum_{p \in t^\bullet} x_p \ge 1, \quad \forall t \in T$$
+
+
+Tuy nhiên với công thức trên, khi tồn tại một place vừa là input và vừa là input thì sẽ gây ra các thiếu sót trong việc tìm deadlock, vì vậy công thức trên phải chuyển thành:
+
+$$\sum_{p \in ^\bullet t} (1 - x_p) + \sum_{p \in (t^\bullet \setminus ^\bullet t)} x_p \ge 1, \quad \forall t \in T$$
+
+Trong đó:
+\begin{itemize}
+    \item $\sum_{p \in ^\bullet t} (1 - x_p)$: Số lượng Input Place bị thiếu token.
+    \item $\sum_{p \in (t^\bullet \setminus ^\bullet t)} x_p$: Số lượng Pure Output Place (output nhưng không phải input) đang chứa token.
+\end{itemize}
+
+
+Chỉ cần tổng này $\ge 1$, transition $t$ sẽ không thể bắn.
+
+\subsubsection{Bước 5: Giải và Kiểm tra}
+
+Do hạn chế của ILP và tính chưa đủ của phương trình trạng thái, nghiệm tiềm năng cần được kiểm chứng lặp lại (trong code nhóm giới hạn trong 50 lần).
+
+\textbf{a. Hàm Mục tiêu:}
+Trong mỗi vòng lặp, ILP được thiết lập để tối thiểu hóa tổng số token, ở đây nhóm quyết định sẽ ưu tiên tìm các deadlock nhỏ gọn nhất:
+$$\text{Minimize } Z = \sum_{p \in P} x_p$$
+
+\textbf{b. Kiểm tra 2 lớp:}
+Nghiệm ILP được làm tròn (ngưỡng 0.9) để thu được Marking ứng viên $M_{cand}$. $M_{cand}$ phải vượt qua hai kiểm tra:
+
+\begin{enumerate}
+    \item Kiểm tra một trạng thái có thể khai hỏa transition hay không: Kiểm tra bằng logic thuần túy: Nếu bất kỳ transition ($t$) nào có thể kích hoạt trên $M_{cand}$, nghiệm bị loại.
+    \item Kiểm tra một trạng thái có thể đạt tới được hay không: Sử dụng BDD để kiểm tra xem $M_{cand}$ có thuộc tập trạng thái đạt tới được ($R$) hay không:
+    $$\text{IsReachable} \iff M_{cand} \in R$$
+\end{enumerate}
+
+\textbf{c. Loại bỏ Nghiệm sai (Canonical Cut):}
+Nếu $M_{cand}$ thất bại ở bất kỳ kiểm tra nào, một ràng buộc \textbf{Canonical Cut} sẽ được thêm vào bộ giải để loại bỏ nghiệm này trong lần lặp tiếp theo:
+$$\sum_{p \in \text{On}} x_p - \sum_{p \in \text{Off}} x_p \le |\text{On}| - 1$$
+
+Với $\text{On} = \{p \mid x_p = 1\}$ và $\text{Off} = \{p \mid x_p = 0\}$ trong nghiệm $M_{cand}$ vừa tìm được.
+
+
+
+\subsection{Kết quả thực nghiệm}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{graphics/mytest2_mini.png}
+\caption{Hình ảnh mô tả mạng Petri của file mytest2\_mini.pnml}
+\end{figure}
+
+Ví dụ với file \texttt{mytest2\_mini.pnml}, chương trình thực thi các bước trên và trả về kết quả marking: $$\{p_1: 1, p_2: 1, p_3: 1, p_4: 1, p_{23}: 0\}$$ 
+
+Đây là một deadlock hợp lệ và đạt tới được.
+% \pagebreak

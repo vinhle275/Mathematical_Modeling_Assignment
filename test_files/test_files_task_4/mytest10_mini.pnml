@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<!--created Sat Nov 22 21:29:25 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-21A8-8325B-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>test</text>
+  </name>
+ <page id="g-21A8-832A2-1">
+  <place id="p-21A8-832AC-2">
+  <name>
+   <text>p0</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="30" y="260"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832BF-3">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="35" y="435"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832C3-4">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="360" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832C4-5">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="360" y="240"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832C5-6">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="360" y="445"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832C5-7">
+  <name>
+   <text>p5</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="370" y="660"/>
+   </graphics>
+  </place>
+  <place id="p-21A8-832C6-8">
+  <name>
+   <text>p6</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="805" y="345"/>
+   </graphics>
+  </place>
+  <transition id="t-21A8-832C7-9">
+  <name>
+   <text>t0</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="155"/>
+   </graphics>
+  </transition>
+  <transition id="t-21A8-832CA-10">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="335"/>
+   </graphics>
+  </transition>
+  <transition id="t-21A8-832CA-11">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="190" y="540"/>
+   </graphics>
+  </transition>
+  <transition id="t-21A8-832CB-12">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="615" y="240"/>
+   </graphics>
+  </transition>
+  <transition id="t-21A8-832CC-13">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="615" y="450"/>
+   </graphics>
+  </transition>
+  <arc id="e-21A8-832D1-14" source="t-21A8-832CB-12" target="p-21A8-832C6-8">
+  </arc>
+  <arc id="e-21A8-832D4-15" source="t-21A8-832C7-9" target="p-21A8-832C3-4">
+  </arc>
+  <arc id="e-21A8-832D5-16" source="p-21A8-832BF-3" target="t-21A8-832CA-11">
+  </arc>
+  <arc id="e-21A8-832D5-17" source="p-21A8-832AC-2" target="t-21A8-832CA-10">
+  </arc>
+  <arc id="e-21A8-832D5-18" source="p-21A8-832AC-2" target="t-21A8-832C7-9">
+  </arc>
+  <arc id="e-21A8-832D6-19" source="t-21A8-832CC-13" target="p-21A8-832C6-8">
+  </arc>
+  <arc id="e-21A8-832D6-20" source="p-21A8-832C4-5" target="t-21A8-832CB-12">
+  </arc>
+  <arc id="e-21A8-832D6-21" source="p-21A8-832C5-7" target="t-21A8-832CC-13">
+  </arc>
+  <arc id="e-21A8-832D7-22" source="p-21A8-832C5-6" target="t-21A8-832CC-13">
+  </arc>
+  <arc id="e-21A8-832D7-23" source="t-21A8-832CA-11" target="p-21A8-832C5-7">
+  </arc>
+  <arc id="e-21A8-832D7-24" source="t-21A8-832CA-10" target="p-21A8-832C5-6">
+  </arc>
+  <arc id="e-21A8-832D8-25" source="t-21A8-832CA-10" target="p-21A8-832C4-5">
+  </arc>
+  <arc id="e-21A8-832D8-26" source="t-21A8-832C7-9" target="p-21A8-832C4-5">
+  </arc>
+ </page>
+ </net>
+</pnml>

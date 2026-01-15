@@ -1,0 +1,121 @@
+\section{Task 1: Đọc và xây dựng mô hình Petri Net từ file PNML}
+\subsection{Mục tiêu}
+
+Trong Mô hình hóa toán học, Petri Nets được sử dụng để mô tả hành vi của các hệ thống phân tán và đồng thời. Nhiệm vụ của \textbf{Task 1} là:
+
+\begin{itemize}
+    \item Xây dựng một hàm phân tích (parser) để đọc \textbf{file PNML} -- định dạng chuẩn nhằm lưu trữ cấu trúc của Petri Net.
+    \item Đọc file PNML, trích xuất và xây dựng mô hình với ba thành phần chính:
+    
+\textit{Places}, \textit{Transitions} và \textit{Arcs} 
+    \item Kiểm tra rằng mô hình thu được là \textbf{hợp lệ và thỏa mãn 1-safe}, tức là mỗi place ở trạng thái ban đầu không được chứa quá một token.
+\end{itemize}
+
+Kết quả cuối cùng là một đối tượng \texttt{PetriNet} hoàn chỉnh, có thể dùng cho các task tiếp theo như tìm reachable markings và chuyển đổi sang BDD.
+
+\subsection{Phương pháp hiện thực}
+Để lưu trữ mô hình Petri Net, nhóm xây dựng một cấu trúc dữ liệu như sau:
+
+\begin{lstlisting}[style=pythonstyle]
+from lxml import etree
+class PetriNet:
+    def __init__(self):
+        self.places = {}              # id -> {name, initial_marking}
+        self.transitions = {}         # id -> {name}
+        self.arcs = []                # list of (source, target)
+\end{lstlisting}
+
+Nhóm sử dụng thư viện \texttt{lxml} của Python để phân tích cấu trúc XML của file PNML. Thư viện này hỗ trợ namespace và XPath, rất tiện lợi khi xử lý các file XML chuẩn như PNML, giúp trích xuất dữ liệu từ các node <place>, <transition>, <arc> một cách dễ dàng và chính xác. 
+Hướng tiếp cận được chia thành các bước chính sau.
+
+\pagebreak
+\subsubsection{Xử lý namespace trong PNML}
+
+Các file PNML thường chứa namespace khá dài, gây bất tiện khi truy xuất trực tiếp theo tên thẻ XML. Do đó chương trình sử dụng cú pháp tổng quát:
+
+\begin{verbatim}
+{*}place
+{*}transition
+{*}arc
+\end{verbatim}
+
+Cách viết \verb|{*}| cho phép tìm kiếm các node tương ứng mà không phụ thuộc vào namespace cụ thể, giúp parser tổng quát hơn cho nhiều file PNML khác nhau.
+
+\subsubsection{Trích xuất các thành phần của Petri Net}
+
+Từ cây XML, chương trình trích xuất ba thuộc tính:
+
+\begin{itemize}
+    \item \textbf{Place}:
+    \begin{itemize}
+        \item Lấy \texttt{id}, \texttt{name}, \texttt{initialMarking}.
+        \item Nếu không có trường \texttt{name}, chương trình tự động gán tên mặc định bằng \texttt{id}.
+        \item Giá trị \texttt{initialMarking} được ép kiểu về \texttt{int} để phục vụ cho việc kiểm tra tính 1-safe.
+    \end{itemize}
+    \item \textbf{Transition}: lấy \texttt{id}, \texttt{name}.
+    \item \textbf{Arc}: Lưu trữ cặp \texttt{(source, target)} theo đúng cấu trúc của Petri Net chuẩn, thể hiện quan hệ dòng chảy giữa places và transitions.
+\end{itemize}
+
+\subsubsection{Kiểm tra tính hợp lệ và ràng buộc 1-safe}
+
+Sau khi đọc xong toàn bộ các node và ghi dữ liệu vào \texttt{PetriNet}, hệ thống thực hiện kiểm tra:
+
+\begin{itemize}
+    \item \textbf{Kiểm tra sự tồn tại của các node}:
+    \begin{itemize}
+        \item Mọi arc phải có cả \texttt{source} và \texttt{target} nằm trong tập các định danh của places hoặc transitions.
+        \item Nếu một arc tham chiếu đến node không tồn tại, chương trình báo ngoại lệ
+        
+        (\texttt{ValueError}).
+    \end{itemize}
+    \pagebreak
+    \item \textbf{Kiểm tra thuộc tính 1-safe}:
+    \begin{itemize}
+        \item Mỗi place chỉ được phép có \texttt{initialMarking} thuộc tập \(\{0, 1\}\).
+        \item Nếu \texttt{initialMarking} lớn hơn 1, chương trình báo lỗi vi phạm 1-safe.
+    \end{itemize}
+\end{itemize}
+
+
+
+
+\subsection{Minh hoạ kết quả}
+
+Khi đọc một file PNML hợp lệ, hàm kiểm tra sẽ in thông báo ra terminal:
+
+\begin{lstlisting}[style=terminal]
+PNML file passed logical consistency checks.
+\end{lstlisting}
+
+Khi in đối tượng \texttt{PetriNet}, kết quả có dạng như sau:
+
+\begin{lstlisting}[style=pythonstyle]
+print(net)
+\end{lstlisting}
+
+\begin{lstlisting}[style=terminal]
+Places:
+ p1: name = start, init = 1
+ p2: name = end, init = 0
+Transitions:
+ t1: name = T1
+ t2: name = T2
+Arcs:
+ p1 -> t1
+ t1 -> p2
+ p2 -> t2
+ t2 -> p1
+\end{lstlisting}
+
+Nếu một \texttt{place} có giá trị \texttt{token} khởi tạo lớn hơn kiểm tra, lỗi được thông báo ra terminal:
+\begin{lstlisting}[style=terminal]
+Place p1 violates 1-safe rule: init=2.
+\end{lstlisting}
+
+Nếu trong file PNML có một \texttt{arc} mà \texttt{source} hoặc \texttt{target} không tồn tại trong danh sách \texttt{place}/\texttt{transition}, thông báo lỗi in ra terminal:
+\begin{lstlisting}[style=terminal]
+Arc source p1 not found in net.
+\end{lstlisting}
+
+Như vậy, hàm \texttt{parser} hoạt động đúng và trích xuất được cấu trúc đầy đủ của Petri Net từ file PNML.
+\pagebreak

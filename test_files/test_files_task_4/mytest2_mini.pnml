@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<!--created Thu Nov 27 13:59:45 2025 by ndrio version 3.9.0-->
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+ <net id="n-4200-13F86-0" type ="http://www.pnml.org/version-2009/grammar/ptnet">
+  <name>
+   <text>mytest2_mini</text>
+  </name>
+ <page id="g-4200-13FA5-1">
+  <place id="p-4200-13FA8-2">
+  <name>
+   <text>p1</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="405"/>
+   </graphics>
+  </place>
+  <place id="p-4200-13FB4-3">
+  <name>
+   <text>p2</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-4200-13FB6-4">
+  <name>
+   <text>p23</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <initialMarking>
+    <text>1</text>
+   </initialMarking>
+   <graphics>
+    <position x="660" y="50"/>
+   </graphics>
+  </place>
+  <place id="p-4200-13FB7-5">
+  <name>
+   <text>p3</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="525" y="250"/>
+   </graphics>
+  </place>
+  <place id="p-4200-13FB9-6">
+  <name>
+   <text>p4</text>
+    <graphics>
+     <offset x="0" y="-10" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="315" y="415"/>
+   </graphics>
+  </place>
+  <transition id="t-4200-13FB9-7">
+  <name>
+   <text>t1</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="30" y="255"/>
+   </graphics>
+  </transition>
+  <transition id="t-4200-13FC3-8">
+  <name>
+   <text>t2</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="525" y="50"/>
+   </graphics>
+  </transition>
+  <transition id="t-4200-13FC4-9">
+  <name>
+   <text>t24</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="655" y="185"/>
+   </graphics>
+  </transition>
+  <transition id="t-4200-13FC4-10">
+  <name>
+   <text>t3</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="535" y="410"/>
+   </graphics>
+  </transition>
+  <transition id="t-4200-13FC5-11">
+  <name>
+   <text>t4</text>
+    <graphics>
+     <offset x="0" y="0" />
+    </graphics>
+  </name>
+   <graphics>
+    <position x="140" y="410"/>
+   </graphics>
+  </transition>
+  <arc id="e-4200-13FC9-12" source="t-4200-13FC5-11" target="p-4200-13FA8-2">
+  </arc>
+  <arc id="e-4200-13FCB-13" source="t-4200-13FC4-10" target="p-4200-13FB9-6">
+  </arc>
+  <arc id="e-4200-13FCB-14" source="t-4200-13FC3-8" target="p-4200-13FB7-5">
+  </arc>
+  <arc id="e-4200-13FCC-15" source="p-4200-13FB4-3" target="t-4200-13FC3-8">
+  </arc>
+  <arc id="e-4200-13FCC-16" source="t-4200-13FB9-7" target="p-4200-13FB4-3">
+  </arc>
+  <arc id="e-4200-13FCC-17" source="p-4200-13FA8-2" target="t-4200-13FB9-7">
+  </arc>
+  <arc id="e-4200-13FCD-18" source="p-4200-13FB6-4" target="t-4200-13FC4-9">
+  </arc>
+  <arc id="e-4200-13FCD-19" source="t-4200-13FC4-9" target="p-4200-13FB7-5">
+  </arc>
+  <arc id="e-4200-13FCE-20" source="t-4200-13FC3-8" target="p-4200-13FB6-4">
+  </arc>
+  <arc id="e-4200-13FCE-21" source="p-4200-13FB7-5" target="t-4200-13FC4-10">
+  </arc>
+  <arc id="e-4200-13FCF-22" source="p-4200-13FB9-6" target="t-4200-13FC5-11">
+  </arc>
+ </page>
+ </net>
+</pnml>
